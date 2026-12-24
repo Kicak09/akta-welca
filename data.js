@@ -15,457 +15,538 @@ const DATA={case1:{
   "Ostatni lot Rysów",
   "Akta Welca"
  ],
- "blurb": "Pasażer klasy biznes nie obudził się na lądowanie. Ośmioro ludzi w śliwkowych mundurach miało do niego dostęp. Winnym uznano tego, który latał najkrócej.",
+ "blurb": "Pasażer klasy biznes nie obudził się na lądowanie. Winnym uznano stewarda, który leciał pierwszy raz. Trzy zdjęcia z tej nocy mówią coś innego.",
  "letter": "<p>Warszawa, 4 stycznia 2027</p><p>Witamy w Dziale Zdarzeń Pokładowych.</p><p>Przejmuje Pani lub Pan biurko po inspektorze Ambrożym Welcu, który prowadził u nas sprawy wewnętrzne przez dwadzieścia jeden lat. Zostało po nim dwanaście teczek. Wszystkie są zamknięte, wszystkie mają winnego i prawomocną decyzję.</p><p>Zadanie jest proste. Proszę sprawdzić, czy akta są kompletne, i podpisać protokoły zniszczenia. Teczki idą do pieca 31 marca.</p><p>Nie oczekuję uwag merytorycznych.</p><p class=\"sig\">Regina Sokolnicka, dyrektor personelu pokładowego</p>",
- "how": "<p class=\"note\">Pan Ambroży nigdy nie robił błędów. Dlatego proszę spojrzeć na raport z „Giewontu” dwa razy. Gdyby czegoś brakowało, jestem piętro niżej.<br>Zofia, archiwum</p>\n<dl><dt>Pięć etapów, jedna noc</dt><dd>Każdy etap daje ustalenia, bez których następny się nie domknie. Na końcu wskazujesz winnego i jedno fałszywe zdanie w raporcie Welca.</dd>\n<dt>Zawsze jedno rozwiązanie</dt><dd>Każdą planszę da się rozwiązać samą logiką. Zgadywanie nie jest potrzebne, a gra nie powie, co dokładnie się nie zgadza.</dd>\n<dt>Hipotezy</dt><dd>„Hipoteza” otwiera próbę w osobnym kolorze. Możesz ją przyjąć albo odrzucić w całości, do trzech poziomów w głąb.</dd>\n<dt>Podpowiedzi</dt><dd>Najpierw mówią, które poszlaki połączyć. Dopiero na życzenie pokazują, o kogo chodzi, i sam wniosek.</dd></dl>",
+ "how": "<p class=\"note\">Pan Ambroży nigdy nie robił błędów. Dlatego proszę spojrzeć na raport z „Giewontu” dwa razy. Gdyby czegoś brakowało, jestem piętro niżej.<br>Zofia, archiwum</p>\n<dl><dt>Jedna osoba, jedna poszlaka</dt><dd>Wybierasz twarz i od razu widzisz jej poszlakę, tuż nad planem kabiny.</dd>\n<dt>Od małego planu do całej kabiny</dt><dd>Pierwszy plan ma sześć osób i jest na rozgrzewkę. Trzeci ma dziewięć i wymaga prawdziwego główkowania.</dd>\n<dt>Zawsze da się wydedukować</dt><dd>Każdy krok wynika z poprzedniego. Zgadywanie nie jest potrzebne.</dd>\n<dt>Pomoc</dt><dd>Najpierw mówi, komu się przyjrzeć. Dopiero potem wyjaśnia następny krok jednym zdaniem.</dd></dl>",
  "people": {
   "I": {
    "k": "I",
    "s": "Iwona",
    "n": "Iwona Radwan",
    "r": "szefowa pokładu",
-   "b": "Dwadzieścia sześć lat w powietrzu. Zna na pamięć numery foteli wszystkich, którzy kiedykolwiek złożyli na nią skargę. Skarg było cztery."
+   "b": "Dwadzieścia sześć lat w powietrzu. Pamięta numery foteli wszystkich, którzy złożyli na nią skargę."
   },
   "T": {
    "k": "T",
    "s": "Tadeusz",
    "n": "Tadeusz Mroczek",
    "r": "steward, klasa biznes",
-   "b": "Nalewa herbatę tak, że pasażerowie milkną. Zbiera zapalniczki z linii, których już nie ma, choć sam nie pali."
+   "b": "Nalewa herbatę tak, że pasażerowie milkną. Zbiera zapalniczki z linii, których już nie ma."
   },
   "L": {
    "k": "L",
    "s": "Lena",
    "n": "Lena Okoń",
    "r": "stewardesa, klasa biznes",
-   "b": "Mówi pięcioma językami i w każdym potrafi zmienić temat. W rubryce „kontakt w nagłym wypadku” wpisała numer centrali."
+   "b": "Mówi pięcioma językami i w każdym potrafi zmienić temat."
   },
   "S": {
    "k": "S",
    "s": "Sabina",
    "n": "Sabina Wrona",
    "r": "stewardesa, klasa premium",
-   "b": "Najlepszy wynik na egzaminie ewakuacyjnym w historii linii. Od roku prosi o loty nocne, bo w dzień „za dobrze widać”."
+   "b": "Najlepszy wynik na egzaminie ewakuacyjnym w historii linii. Od roku prosi tylko o loty nocne."
   },
   "P": {
    "k": "P",
    "s": "Patryk",
    "n": "Patryk Lis",
    "r": "steward, pierwszy samodzielny rejs",
-   "b": "Dwadzieścia trzy lata, buty o numer za duże. Wszystko zapisuje w notesie, nawet to, o co nikt nie pytał."
+   "b": "Dwadzieścia trzy lata, buty o numer za duże. Wszystko zapisuje w notesie."
   },
   "N": {
    "k": "N",
    "s": "Nadia",
    "n": "Nadia Kos",
    "r": "stewardesa, klasa ekonomiczna",
-   "b": "Umie uspokoić płaczące dziecko z odległości trzech rzędów. Gra w karty wyłącznie na zapałki i zawsze je liczy."
+   "b": "Umie uspokoić płaczące dziecko z odległości trzech rzędów."
   },
   "O": {
    "k": "O",
    "s": "Oskar",
    "n": "Oskar Zięba",
    "r": "steward, klasa ekonomiczna",
-   "b": "Rzeczowy i szybki. Ma na nadgarstku dwa zegarki: jeden na czas warszawski, drugi, jak mówi, na szczęście."
+   "b": "Rzeczowy i szybki. Nosi dwa zegarki: jeden na czas warszawski, drugi, jak mówi, na szczęście."
   },
   "B": {
    "k": "B",
    "s": "Bruno",
    "n": "Bruno Halicz",
    "r": "steward, kuchnia tylna",
-   "b": "Były bokser. Kuchnię tylną nazywa swoim narożnikiem i niechętnie z niego wychodzi. Wie, kto z kim zamienił się na dyżury."
+   "b": "Były bokser. Kuchnię tylną nazywa swoim narożnikiem."
   },
   "W": {
    "k": "D",
    "s": "Dahl",
    "n": "Wiktor Dahl",
    "r": "pasażer, klasa biznes",
-   "b": "Rewident akt personalnych wynajęty przez zarząd. Leciał prywatnie, z kopertą, której nie oddał do schowka."
+   "b": "Rewident akt personalnych. Leciał z kopertą, której nie oddał do schowka."
   }
  },
- "intro": "<p>Noc z 14 na 15 lutego 2011 roku. „Giewont”, największy samolot Polskich Linii Halny, wraca z Nowego Jorku do Warszawy. Godziny w tych aktach podano w czasie uniwersalnym, tak jak w dzienniku pokładowym.</p><p>O 03:10 w kabinie odpoczynku załogi znaleziono pasażera, Wiktora Dahla. Leżał przykryty kocem, jakby spał. Na stoliku został ślad po filiżance, ale filiżanki nie było. Lekarz z klasy ekonomicznej stwierdził zgon, a badanie wykazało w herbacie krople nasenne z apteczki lekarskiej.</p><p>Dahl był rewidentem. Przez trzy miesiące czytał akta personalne załóg. Miał przy sobie kopertę z jedną kartką. Koperta zniknęła razem z filiżanką.</p><p>Inspektor Welc zamknął sprawę w dziewięć dni. Winnym uznał Patryka Lisa, stażystę, który znalazł ciało. Lisa zwolniono. W teczce zostały surowe dane: czujniki, rejestr, zeznania i spis zawartości wózka. Welc ich nie skomentował.</p><i class=\"n\">Na okładce, ołówkiem, ręką Welca: „Policzyć jeszcze raz. Ale nie tutaj”.</i>",
+ "intro": "<p>Noc z 14 na 15 lutego 2011 roku. Samolot „Giewont” leci z Nowego Jorku do Warszawy.</p><p>Wiktor Dahl, pasażer klasy biznes, zostaje znaleziony martwy. W jego herbacie były krople nasenne z pokładowej apteczki.</p><p>Dahl był rewidentem. Czytał akta personalne załóg i miał przy sobie kopertę z kartką pełną cudzych tajemnic. Koperta zniknęła.</p><p>Inspektor Welc obwinił Patryka Lisa, bo to on znalazł ciało. Sprawdź, czy miał rację.</p><p>Zostały trzy zdjęcia z kamer pod sufitem: 01:50, 02:30 i 02:50. Twarze są na nich nieczytelne. Na każdym Dahl jest z kimś <b>sam na sam</b>.</p><i class=\"n\">Na okładce, ołówkiem, ręką Welca: „Policzyć jeszcze raz. Ale nie tutaj”.</i>",
  "zones": {
-  "G": {
-   "n": "garderoba",
-   "h": "Garder.",
-   "k": "1"
+  "G": "garderoba",
+  "K": "kuchnia przednia",
+  "B": "klasa biznes",
+  "C": "kabina odpoczynku",
+  "R": "klasa premium",
+  "M": "kuchnia środkowa",
+  "E": "klasa ekonomiczna",
+  "Z": "kuchnia tylna"
+ },
+ "map": [
+  "GGKKKKKXX",
+  "GBBBBBBBB",
+  "BBBBBBBBB",
+  "CCRRRRRMM",
+  "CCRRRRRMM",
+  "EEEEEEEEE",
+  "EEEEEEEEE",
+  "ZEEEEEEEZ",
+  "ZZZZZZZZZ"
+ ],
+ "st": {
+  "1": {
+   "type": "plan",
+   "t": "01:50",
+   "sub": "Przód samolotu",
+   "size": "6 osób",
+   "story": "Kabina śpi. Dahl nie śpi i nie jest sam: ktoś z załogi dotrzymuje mu towarzystwa.",
+   "rows": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "cols": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "people": [
+    "I",
+    "T",
+    "L",
+    "S",
+    "P",
+    "W"
+   ],
+   "block": {
+    "2-1": "śpiący pasażer",
+    "2-3": "śpiący pasażer",
+    "2-4": "śpiący pasażer",
+    "3-4": "śpiący pasażer",
+    "4-5": "śpiący pasażer",
+    "5-3": "śpiący pasażer",
+    "5-5": "śpiący pasażer",
+    "6-1": "śpiący pasażer",
+    "6-4": "śpiący pasażer",
+    "6-5": "śpiący pasażer",
+    "1-3": "wózek",
+    "1-5": "wózek"
+   },
+   "F": {
+    "window": [
+     "3-0",
+     "6-0"
+    ],
+    "zE": [
+     "6-0",
+     "6-2",
+     "6-3"
+    ],
+    "aisle": [
+     "2-2",
+     "3-2",
+     "4-2",
+     "5-2",
+     "6-2"
+    ],
+    "zK": [
+     "1-2",
+     "1-4"
+    ]
+   },
+   "say": {
+    "T": "Siedział [przy oknie|u:window].",
+    "L": "Była [w klasie ekonomicznej|u:zE].",
+    "I": "Stała [w przejściu|u:aisle].",
+    "S": "Była [po skosie tuż obok Tadeusza|r:T:diag:0].",
+    "P": "Był [w kuchni przedniej|u:zK].",
+    "W": "Nikt nie pamięta, gdzie siedział. Był z kimś sam na sam."
+   },
+   "done": "+A3L84Se3JXZ6JHcgoWZqBSYtBSZp5GI1tWau5WZppHZgcHIHS8boNGIsEmbpJWYTBSekVGd3BSYCWcY8WcZsBSdr5We6N2bwR2bgUWaulmYhtGI3BSavtGIh5GI6IYxzO8Zlp3Y6NHIuVGZlpGIJ5Dc84DcvwjLhl2YZSsakpHIhdHZgUmejp3clpGIFS8cgUGbBBiLhR3cvJHcgknYhJYx5JGIhdXYyB3cgwSmETXYiJXZoBigFHGZvBHIu9GIvRHI5JWekdEIuMXZupXaiBSZpNXYstGI3BSbhNHItVGboFGRgoHICWceiBCM1oTMwAyTg4iezVXZkFGV+AHP"
   },
-  "K": {
-   "n": "kuchnia przednia",
-   "h": "K. przed.",
-   "k": "2"
+  "2": {
+   "type": "plan",
+   "t": "02:30",
+   "sub": "Środek i ogon samolotu",
+   "size": "7 osób",
+   "story": "Po turbulencji Dahl wstał i zmienił miejsce. Tadeusz i Iwona są w kuchni przedniej, poza tym planem.",
+   "rows": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "cols": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "people": [
+    "L",
+    "S",
+    "P",
+    "N",
+    "O",
+    "B",
+    "W"
+   ],
+   "block": {
+    "3-4": "śpiący pasażer",
+    "4-5": "śpiący pasażer",
+    "5-3": "śpiący pasażer",
+    "5-5": "śpiący pasażer",
+    "6-1": "śpiący pasażer",
+    "6-4": "śpiący pasażer",
+    "6-5": "śpiący pasażer",
+    "7-0": "śpiący pasażer",
+    "7-1": "śpiący pasażer",
+    "7-3": "śpiący pasażer",
+    "8-5": "śpiący pasażer",
+    "7-2": "wózek",
+    "8-0": "wózek",
+    "8-2": "wózek"
+   },
+   "F": {
+    "aisle": [
+     "3-2",
+     "3-6",
+     "4-2",
+     "4-6",
+     "5-2",
+     "5-6",
+     "6-2",
+     "6-6",
+     "7-6",
+     "8-6"
+    ],
+    "zB": [
+     "3-0",
+     "3-1",
+     "3-2",
+     "3-3",
+     "3-5",
+     "3-6"
+    ],
+    "zC": [
+     "4-0",
+     "4-1",
+     "5-0",
+     "5-1"
+    ],
+    "trol": [
+     "6-2",
+     "8-1",
+     "8-3",
+     "9-0"
+    ],
+    "kit": [
+     "9-0",
+     "9-1",
+     "9-2",
+     "9-3",
+     "9-4",
+     "9-5",
+     "9-6"
+    ],
+    "zE": [
+     "6-0",
+     "6-2",
+     "6-3",
+     "6-6",
+     "7-4",
+     "7-5",
+     "7-6",
+     "8-1",
+     "8-3",
+     "8-4",
+     "8-6"
+    ]
+   },
+   "say": {
+    "N": "Stała [w przejściu|u:aisle] [w klasie biznes|u:zB].",
+    "S": "Była [w kabinie odpoczynku|u:zC], [po skosie tuż obok Nadii|r:N:diag:0].",
+    "L": "Była [tuż przy wózku|u:trol].",
+    "P": "Był [w którejś z kuchni|u:kit].",
+    "O": "Był [w klasie ekonomicznej|u:zE].",
+    "B": "Był [kolumnę na lewo od Patryka|r:P:dc:-1].",
+    "W": "Przesiadł się, nie wiadomo dokąd. Był z kimś sam na sam."
+   },
+   "done": "=4DcvwjLHScajtZx1B3dg82ZgIYxhl2c11GIbW8b0tEIuUHcZSMdzdHIFSsah1GIllmbgUWa39mclxbxhNXYwBialJ3sDT3ag8GZgwSan9mgFHmegEGbkBSZp5WaiF2agcHIp92agEmbgIYxhxbxlxGIshWYEBiLh5WaiF2U+AHP"
   },
-  "B": {
-   "n": "klasa biznes",
-   "h": "Biznes",
-   "k": "3"
+  "3": {
+   "type": "plan",
+   "t": "02:50",
+   "sub": "Cała kabina",
+   "size": "9 osób",
+   "story": "Dwadzieścia minut później. Dahl się nie ruszył. Na planie jest już cała załoga.",
+   "rows": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "cols": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "people": [
+    "I",
+    "T",
+    "L",
+    "S",
+    "P",
+    "N",
+    "O",
+    "B",
+    "W"
+   ],
+   "block": {
+    "2-1": "śpiący pasażer",
+    "2-3": "śpiący pasażer",
+    "2-4": "śpiący pasażer",
+    "2-7": "śpiący pasażer",
+    "3-4": "śpiący pasażer",
+    "4-5": "śpiący pasażer",
+    "5-3": "śpiący pasażer",
+    "5-5": "śpiący pasażer",
+    "6-1": "śpiący pasażer",
+    "6-4": "śpiący pasażer",
+    "6-5": "śpiący pasażer",
+    "6-7": "śpiący pasażer",
+    "6-8": "śpiący pasażer",
+    "7-0": "śpiący pasażer",
+    "7-1": "śpiący pasażer",
+    "7-3": "śpiący pasażer",
+    "7-7": "śpiący pasażer",
+    "8-5": "śpiący pasażer",
+    "8-7": "śpiący pasażer",
+    "4-6": "wózek",
+    "5-6": "wózek",
+    "5-7": "wózek",
+    "7-2": "wózek"
+   },
+   "F": {
+    "trol": [
+     "4-7",
+     "5-8",
+     "6-2",
+     "8-2"
+    ],
+    "aisle": [
+     "2-2",
+     "2-6",
+     "3-2",
+     "3-6",
+     "4-2",
+     "5-2",
+     "6-2",
+     "6-6",
+     "7-6",
+     "8-2",
+     "8-6"
+    ],
+    "seat": [
+     "2-5",
+     "2-8",
+     "3-0",
+     "3-1",
+     "3-3",
+     "3-5",
+     "3-7",
+     "3-8",
+     "4-3",
+     "4-4",
+     "5-4",
+     "6-0",
+     "6-3",
+     "7-4",
+     "7-5",
+     "7-8",
+     "8-1",
+     "8-3",
+     "8-4"
+    ],
+    "kit": [
+     "1-2",
+     "1-3",
+     "1-4",
+     "1-5",
+     "1-6",
+     "4-7",
+     "4-8",
+     "5-8",
+     "8-0",
+     "8-8",
+     "9-0",
+     "9-1",
+     "9-2",
+     "9-3",
+     "9-4",
+     "9-5",
+     "9-6",
+     "9-7",
+     "9-8"
+    ],
+    "zE": [
+     "6-0",
+     "6-2",
+     "6-3",
+     "6-6",
+     "7-4",
+     "7-5",
+     "7-6",
+     "7-8",
+     "8-1",
+     "8-2",
+     "8-3",
+     "8-4",
+     "8-6"
+    ]
+   },
+   "say": {
+    "I": "Była [tuż przy wózku|u:trol].",
+    "S": "Była [rząd za Iwoną|r:I:dr:1].",
+    "B": "Był [trzy rzędy za Iwoną|r:I:dr:3].",
+    "T": "Stał [w przejściu|u:aisle].",
+    "L": "Siedziała [w fotelu|u:seat].",
+    "P": "Był [rząd za Leną|r:L:dr:1].",
+    "O": "Był [w którejś z kuchni|u:kit], [kolumnę na lewo od Brunona|r:B:dc:-1].",
+    "N": "Była [w klasie ekonomicznej|u:zE].",
+    "W": "Leżał [dokładnie tam, gdzie o 02:30|f:5-0]. Był z kimś sam na sam."
+   },
+   "done": "+A3L84SmETXYiJXZoByhEHGZvBHIhJYxn9WbgEGZ8WcYLBiL5J2bz9GI5pnc0BSej9mbgoWZ0BSeCWceiBSblxGahREI6BSbhNHIh5GItF2cgUGvFDybrxWeU5Dc84DcvwjLjxWZXBigFnmbpdnYvBybnVmag8GdgkGItJXYsFGICW8czOcauR2bwBiallmb6W8sDDHIZSMbpdHajBibvBybUBiLrlnc0FGU+AHP"
   },
-  "C": {
-   "n": "kabina odpoczynku",
-   "h": "Odpocz.",
-   "k": "4"
+  "4": {
+   "type": "say",
+   "t": "Sześć zeznań",
+   "story": "Tadeusz, Sabina i Patryk byli z Dahlem sam na sam. Jedna z tych trzech osób podała mu wtedy herbatę. Welc zapisał po jednym zdaniu od sześciu świadków.",
+   "rules": [
+    "<b>Dokładnie dwie osoby kłamią.</b> Pozostałe cztery mówią prawdę.",
+    "Jedną z kłamiących jest osoba, która podała herbatę.",
+    "Część zdań sprawdzisz na swoich planach."
+   ],
+   "done": "==gPw9CPusWZ6N7w3BSZ8WcYr9GcgwybnVWarFGdg82Qg4igFH2dvh2YgsZxvNGIpBiallmbkVmeyBHIp5GajV3agcHI5RWZ0dHICWcY0NFIuUHZvd3bwBybnVmbulGI6BSZsFGIsIYxh1WYCW8azBCvFXGdgIXYrN3T+AHP+A3L84CMzojMwAybgkJx0FmYyVGagEmgFHGZvBHIh5WaiF2U+AHP"
   },
-  "R": {
-   "n": "klasa premium",
-   "h": "Premium",
-   "k": "5"
+  "5": {
+   "type": "box",
+   "t": "Wózek numer siedem",
+   "story": "Po lądowaniu zaplombowano wózek, w którym załoga trzymała drobiazgi. Pięć szuflad, w każdej jeden przedmiot. Ktoś dołożył do każdej pasek wycięty z kartki Dahla: tajemnicę właściciela szuflady.",
+   "rules": [
+    "Szuflada 1 jest na samej górze, 5 na samym dole.",
+    "Każda należy do innej osoby i ma inny przedmiot oraz inną tajemnicę.",
+    "„Tuż pod” i „tuż nad” znaczy: w sąsiedniej szufladzie."
+   ],
+   "clues": [
+    "Szuflada 1 należy do osoby, która o 02:50 była w kuchni przedniej.",
+    "Szuflada Leny jest tuż nad szufladą Patryka.",
+    "Szuflada Sabiny jest wyżej niż szuflada Tadeusza.",
+    "Zapalniczka leży w szufladzie Tadeusza.",
+    "Pusta koperta leży tuż pod zapalniczką.",
+    "Filiżanka leży tuż pod kluczem do apteczki.",
+    "Przemyt zegarków dotyczy osoby z kluczem.",
+    "Drugi etat dotyczy osoby z kopertą.",
+    "Podrobione badania są tuż nad długami karcianymi."
+   ],
+   "done": "=4DcvwjLFSMdzVHUg4SmETnclB3brBSYCWcYp1GIh5WZMBiLp1WarR3c5p3c3BCZlpncwBigFH2dvh2YgUmczOMdrBCLptmchdWZ6BSagk2a6NWZ0BXYg8GZgo3Y1x2agIYxhlWbgIXYrN3T+AHP+A3L84SnAKeZpt2cyF2alxGIhlmbhRWYiBSZu9Wai9mck9GceCo4g0WZpt2chBHI6BSblpXYyBCL55WaiF2UgUWa6RWYsZWd6NHI3BSYCWcY8WcZsBSasB3bytGIFS8a0p3clJHI6BSYr5WY8WcaslmR+AHP"
   },
-  "M": {
-   "n": "kuchnia środkowa",
-   "h": "K. środk.",
-   "k": "6"
-  },
-  "E": {
-   "n": "klasa ekonomiczna",
-   "h": "Ekonom.",
-   "k": "7"
-  },
-  "Z": {
-   "n": "kuchnia tylna",
-   "h": "K. tylna",
-   "k": "8"
+  "6": {
+   "type": "rap",
+   "t": "Raport Welca",
+   "story": "Raport ma sześć ustaleń i jeden wniosek. Podpis jest równy, bez zawahania. Dokładnie jedno ustalenie jest fałszywe. Znajdź je i wskaż prawdziwego winnego.",
+   "done": "+A3L84ybnF2Yph2QgcHItl3dvRnchR3cgUWazFGcgkneyBHI1xWZ09GagcHIZScazBSYulnejFmegE2a6NWZ0BSYuBXmET3ch5EIusZxppHZg8GZgEGdhxGIh52bydFIh5WaiF2U+AHP+k2L84SnAKuNgKskGKOoCHjnAKOI60WZpt2dzOsgF/GIsU3c5JHZvBSZpN2bydHZvBSYO5jIuJSPzNXYsNGIpxjPw9CPusWZqlmbpxGIHS8mFXmezBSYCWcYp1GIhtGdyF2S+AHP+A3L84ydzO8azFGcgcIxZScawBybCWceiBCajFGZhxmZ1p3cgcFIuEGboFGRgk2a0JXYrByc5JHZvByb0BSYnVncEBiLhNGbldFIuEEIhRnbvtGIvdWZuRXY3lncwBiegkmaz5WZwBSdr9mcgIYxzOMcgIYxhR3cvRGIzlGTgsWeyRXYQBSdp5WZp5Gbvdneg8GcgUWauR2bnlHdgE2dkBiO1dXZsVmeyBHIkN7w39GZg8GdgEmezdncllGUg4SZpNXawNHI3BSYtBSZp5GIoNWeyN7w0tGIsknejVmeyBSZpdHZgUmejp3clpGIvRXmEnGc5pncwBSarp3YlRHIvRkPwxjPw9CPuUWat9GZhl2dbWMIZSMZ3FmcwVWauBigFH2cpBXYOBiLHScaslXbvBHIZScazBigFf2sD3GIllmbgkGI5RFIvNGIhl2YZSsakpHIl1WYzBSZ0BShEL2bzBCZlpncwBigFHWatByYsV2Vg4ial5Gb5RHIp5GajV3agcHICWceiBya5JHdhBFIwMjOyADIPBiL2Aicl1WduBSZp5WZsFGdzVHIvJYx5JGIldXe6NngFHmR+AHP+A3L84SawtZxgcIxbW8bnBSZ8WMIsknbh52brVmeyBHIs0WZj92ag82ZgIYx5J3a5pncwBycpxEIrlnc0FGUgATN6IDMg8EIukJx0FmYyVGag0WY0BSdtBSYCWcYk9GcgAzM6IDMg8EIuU3aulnej9Gck9GIllmbpJWYrBydgk2brBSYuBSYCWcYrVmejBCM1oTMwAyT+AHP+A3L84SZjpWaulGbgoWZuRWZqBydgwSZjRnchtGIqVmavd3cgEmbg8GdgIYxhlWbgwGahREIucIxyFGcvBSYrlHdvRGI11WZ6NGIsEGd5BHIllmbgQ3ap5GI1t2by1mgFP7wwBydg8mYgwSezpWZyBSZuN2buBSYCWcYyJGIpBCLCWcai9mck9GcgoWZqBymF/GdrBSZyN7w0tGIsg2YhlmbhRWYiBSYuBSYCWcY0FGbgU3avJHIk9EIuoWZ6J3bnBiehJ3bjBSYCWcYppHZpdHIh52bydFIh5WaiF2U+AHP"
   }
  },
- "times": [
-  "01:20",
-  "01:50",
-  "02:14",
-  "02:30",
-  "02:50",
-  "03:10"
- ],
- "plan": {
-  "map": [
-   "GGKKKKKXX",
-   "GBBBBBBBB",
-   "BBBBBBBBB",
-   "CCRRRRRMM",
-   "CCRRRRRMM",
-   "EEEEEEEEE",
-   "EEEEEEEEE",
-   "ZEEEEEEEZ",
-   "ZZZZZZZZZ"
-  ],
-  "block": {
-   "2-1": "sleep",
-   "2-4": "sleep",
-   "2-8": "sleep",
-   "3-0": "sleep",
-   "3-3": "sleep",
-   "3-5": "sleep",
-   "4-4": "sleep",
-   "5-3": "sleep",
-   "5-5": "sleep",
-   "6-0": "sleep",
-   "6-3": "sleep",
-   "6-4": "sleep",
-   "7-1": "sleep",
-   "7-5": "sleep",
-   "7-8": "sleep",
-   "8-1": "sleep",
-   "8-3": "sleep",
-   "8-5": "sleep",
-   "1-3": "trol",
-   "2-2": "trol",
-   "4-8": "trol",
-   "7-6": "trol",
-   "9-7": "trol"
-  },
-  "lamp": [
-   "2-3",
-   "2-7",
-   "3-4",
-   "3-8",
-   "4-5",
-   "5-4",
-   "6-1",
-   "6-7",
-   "7-3",
-   "7-7",
-   "8-4",
-   "8-7"
-  ]
+ "wit": {
+  "T": "Dahl nie chciał ode mnie herbaty.",
+  "S": "O 02:30 Dahl miał już pustą filiżankę.",
+  "P": "O 02:50 filiżanka stała pusta przy koi.",
+  "L": "O 02:14, po turbulencji, sprzątałam przy fotelu Dahla. Filiżanki jeszcze nie było.",
+  "N": "O 02:30 stałam w przejściu w klasie biznes.",
+  "O": "O 02:50 zmywałem naczynia w kuchni tylnej."
  },
- "counts": {
-  "G": "101010",
-  "K": "021101",
-  "B": "321111",
-  "C": "001223",
-  "R": "111121",
-  "M": "110101",
-  "E": "123111",
-  "Z": "211221"
- },
- "tea": [
-  "01:50",
-  "02:30",
-  "02:50"
- ],
- "types": {
-  "R": {
-   "n": "rzetelny"
+ "cats": {
+  "it": {
+   "filizanka": "filiżanka",
+   "klucz": "klucz do apteczki",
+   "koperta": "pusta koperta",
+   "zapalniczka": "zapalniczka",
+   "notes": "notes"
   },
-  "K": {
-   "n": "kłamca"
-  },
-  "X": {
-   "n": "przemienny"
-  },
-  "S": {
-   "n": "stronniczy"
+  "se": {
+   "badania": "podrobione badania lekarskie",
+   "zegarki": "przemyt zegarków",
+   "etat": "drugi etat u konkurencji",
+   "hazard": "długi karciane",
+   "krewny": "krewny w zarządzie"
   }
+ },
+ "short": {
+  "filizanka": "filiżanka",
+  "klucz": "klucz",
+  "koperta": "koperta",
+  "zapalniczka": "zapalniczka",
+  "notes": "notes",
+  "badania": "badania",
+  "zegarki": "zegarki",
+  "etat": "drugi etat",
+  "hazard": "długi",
+  "krewny": "krewny"
  },
  "catn": {
   "os": "Osoba",
   "it": "Przedmiot",
-  "pl": "Plomba",
   "se": "Tajemnica"
  },
- "cats": {
-  "it": {
-   "gwizdek": "gwizdek ratunkowy",
-   "zapalniczka": "zapalniczka",
-   "koperta": "pusta koperta",
-   "filizanka": "filiżanka",
-   "rekawiczka": "rękawiczka",
-   "karty": "talia kart",
-   "klucz": "klucz do apteczki",
-   "latarka": "latarka"
-  },
-  "pl": {
-   "czerwona": "czerwona",
-   "biala": "biała",
-   "zielona": "zielona",
-   "niebieska": "niebieska",
-   "zolta": "żółta",
-   "czarna": "czarna",
-   "szara": "szara",
-   "fioletowa": "fioletowa"
-  },
-  "se": {
-   "wypadek": "zatajony wypadek na szkoleniu",
-   "hazard": "długi karciane",
-   "etat": "drugi etat u konkurencji",
-   "badania": "podrobione badania lekarskie",
-   "krewny": "krewny w zarządzie",
-   "slub": "tajny ślub",
-   "zegarki": "przemyt zegarków",
-   "grafiki": "handel grafikami"
-  }
- },
- "short": {
-  "gwizdek": "gwizdek",
-  "zapalniczka": "zapaln.",
-  "koperta": "koperta",
-  "filizanka": "filiżanka",
-  "rekawiczka": "rękaw.",
-  "karty": "karty",
-  "klucz": "klucz",
-  "latarka": "latarka",
-  "wypadek": "wypadek",
-  "hazard": "długi",
-  "etat": "2. etat",
-  "badania": "badania",
-  "krewny": "krewny",
-  "slub": "ślub",
-  "zegarki": "zegarki",
-  "grafiki": "grafiki"
- },
- "hex": {
-  "czerwona": "#d62839",
-  "biala": "#ffffff",
-  "zielona": "#2a9d4a",
-  "niebieska": "#2a6fdb",
-  "zolta": "#ffd60a",
-  "czarna": "#1d1a20",
-  "szara": "#a3a0a8",
-  "fioletowa": "#8a3ffc"
- },
- "dark": [
-  "czerwona",
-  "zielona",
-  "niebieska",
-  "czarna",
-  "fioletowa"
- ],
- "say": {
-  "I": [
-   "Klucz wzięła osoba stronnicza.",
-   "O 02:50 byłam w klasie biznes.",
-   "To nie Sabina wzięła klucz."
-  ],
-  "T": [
-   "To nie Iwona wzięła klucz.",
-   "Herbaty nie podano o 01:50.",
-   "O 01:20 byłem w kuchni środkowej."
-  ],
-  "L": [
-   "Iwona i Nadia są świadkami tego samego typu.",
-   "Kopertę zabrała osoba rzetelna.",
-   "Nie wzięłam klucza."
-  ],
-  "S": [
-   "Iwona jest świadkiem przemiennym.",
-   "Kopertę zabrała ta sama osoba, która podała herbatę.",
-   "Herbatę podano o 02:50."
-  ],
-  "P": [
-   "Tadeusz jest świadkiem stronniczym.",
-   "To nie Tadeusz wziął klucz.",
-   "Oskar nie jest świadkiem rzetelnym."
-  ],
-  "N": [
-   "O 03:10 byłam w klasie ekonomicznej.",
-   "To nie Sabina wzięła klucz.",
-   "Nie wzięłam klucza."
-  ],
-  "O": [
-   "Klucz i kopertę wzięły osoby różnej płci.",
-   "Lena jest świadkiem przemiennym.",
-   "O 01:20 byłem w kuchni tylnej."
-  ],
-  "B": [
-   "Nie wziąłem klucza.",
-   "Lena jest świadkiem rzetelnym.",
-   "Wśród czterech kobiet z załogi są dokładnie dwie osoby rzetelne."
-  ]
- },
- "st": {
-  "1": {
-   "t": "Turbulencja, 02:14",
-   "story": "<p>O 02:14 „Giewont” spadł o osiemdziesiąt metrów w cztery sekundy. Zgasło światło w przejściach. Kto stał, chwycił się najbliższej rzeczy, kto siedział, wbił palce w podłokietniki.</p><p>Czujniki nacisku w podłodze zapisały tę jedną sekundę. Było ich dziewięcioro: ośmioro z załogi i Wiktor Dahl, który nie spał. Reszta kabiny to śpiący pasażerowie i wózki.</p><p>Żeby odtworzyć noc, trzeba zacząć od chwili, w której nikt nie mógł się ruszyć.</p>",
-   "rules": [
-    "Ustaw dziewięć osób na planie. <b>W każdym rzędzie i w każdej kolumnie jest dokładnie jedna z nich.</b> Kolumn jest dziewięć, przejścia też się liczą.",
-    "Kokpit jest u góry. „Bliżej kokpitu” znaczy: w rzędzie o niższym numerze.",
-    "Nikt nie stoi na polu śpiącego pasażera, wózka ani toalety. Fotel to tylko pole z narysowanym fotelem.",
-    "„Tuż przy wózku” znaczy: pole stykające się z wózkiem bokiem, nie rogiem. Granica stref nie ma znaczenia.",
-    "„Gdzieś między” dotyczy kolumn i nie znaczy „tuż obok”. „Dokładnie w połowie” znaczy: tyle samo rzędów w obie strony.",
-    "Dwie osoby są na jednej przekątnej, gdy dzieli je tyle samo rzędów co kolumn.",
-    "„Zachodzi dokładnie jedno” znaczy: jedno z dwóch zdań jest prawdziwe, drugie fałszywe."
-   ],
-   "clues": [
-    "Zapalona lampka świeciła nad dokładnie jedną kobietą.",
-    "Na fotelach siedzieli dokładnie dwaj mężczyźni.",
-    "W klasie premium nie było żadnej kobiety.",
-    "Iwona była bliżej kokpitu niż Dahl.",
-    "Sabina i Tadeusz byli na jednej przekątnej planu.",
-    "Patryk był dokładnie pięć kolumn na prawo od Sabiny.",
-    "Oskar był bliżej kokpitu niż Patryk.",
-    "Dahl był bliżej kokpitu niż Sabina.",
-    "Rząd Tadeusza leżał dokładnie w połowie między rzędami Iwony i Nadii.",
-    "Kolumna Oskara leżała gdzieś między kolumnami Iwony i Dahla.",
-    "Kolumna Brunona leżała gdzieś między kolumnami Iwony i Sabiny.",
-    "Kolumna Nadii leżała gdzieś między kolumnami Leny i Patryka.",
-    "Kolumna Brunona leżała gdzieś między kolumnami Nadii i Oskara.",
-    "Zachodzi dokładnie jedno: Iwona była w garderobie albo Nadia była w klasie ekonomicznej.",
-    "Zachodzi dokładnie jedno: Patryk był tuż przy wózku albo Iwona była w kabinie odpoczynku.",
-    "Zachodzi dokładnie jedno: Iwona była tuż przy wózku albo Nadia była pod zapaloną lampką.",
-    "Zachodzi dokładnie jedno: Oskar był w klasie ekonomicznej albo Sabina była tuż przy wózku."
-   ],
-   "done": "+A3L84SmEfnclpncwBSYCWcYp1GIlxbxgwSb5RHIvBSY39mgFPHIh1GIllmbgU3ap5mbllmekByVg4SYu9mcXBSYulmYhNFIhJYx5JGIs82ZvtWauByhEnnYg8mbul2dvBHIllmbgUmey9GcgoWZ0BybgUWa6R2ZgwSdr5We6N2bwR2bgUWaulmYhtGIX5Dc84DcvwjLZSMdyVGcvtGIh5GICWce6JHdhBFIuUIxrBXbhxGIFSsbvxWYwFmegQ2bwBCLzVmb6lmYgUWazFGbrBialJYxhNGI3BSbhNHIss0MgEmbgIYxhlmekVWazBCboFGR+AHP",
-   "facts": "dJiLqVmbslHdgkmboNWdrBydg8mb1JnQgwial5mejlWbv52brVGIll2chx2agcHIrlnc0FGUgkGIhlGZh5EIsIXYrN3TgoDNxojMwAyTiwiIuU3aulnej9Gck9GIllmbpJWYrBydgEmbpJWYTBCLtVXatVmcwBSZpNXYstGI3BiezVXZkFGVgwycl5mepJGIll2chx2agcHIshWYEBCLllmYvJXZkJXYnBydgEmblxEIsoWZp5GZlpncwBSauh2Y1tGI3BSYu92dJBiO0EjOyADIPJyW"
-  },
-  "2": {
-   "t": "Rejestr kabinowy",
-   "story": "<p>Każda strefa „Giewontu” liczy ludzi, którzy nie śpią. Robi to, żeby wiedzieć, gdzie dogrzać kabinę. Nie wie, kto to jest. Wie tylko, ilu.</p><p>Welc wyciągnął z rejestru sześć odczytów, od 01:20 do 03:10. Środkowy znasz już co do osoby. Pozostałe trzeba odtworzyć z liczb i z tego, co kto pamiętał.</p><p>Gdzieś w tej tabeli Dahl zostaje z kimś sam na sam. Więcej niż raz.</p>",
-   "rules": [
-    "Ustal, w której z ośmiu stref była każda z dziewięciu osób w każdej z sześciu chwil. Kolumna 02:14 pochodzi z etapu I.",
-    "Między sąsiednimi odczytami każdy albo został w swojej strefie, albo przeszedł do strefy <b>bezpośrednio połączonej</b> na schemacie. Innych ruchów nie było.",
-    "Strefy mają numery od 1 do 8, takie same w tabeli, w rejestrze i na schemacie. Rejestr podaje dokładną liczbę osób w strefie. Dahl też się liczy.",
-    "„Razem” znaczy: w tej samej strefie w tej samej chwili. „Osoby” i „mężczyźni” obejmują także Dahla.",
-    "Przejście liczone jest w obie strony."
-   ],
-   "clues": [
-    "O 02:50 w klasie biznes była dokładnie jedna kobieta.",
-    "O 02:50 Bruno był w swojej strefie sam.",
-    "O 03:10 w kuchni środkowej była dokładnie jedna kobieta.",
-    "Patryk i Bruno byli razem w dokładnie jednej z sześciu chwil.",
-    "Iwona była w garderobie w dokładnie jednej z sześciu chwil.",
-    "Między kolejnymi odczytami Nadia tylko raz została w tej samej strefie.",
-    "Między kolejnymi odczytami Oskar dokładnie trzy razy został w tej samej strefie.",
-    "Oskar był w klasie ekonomicznej w dokładnie dwóch z sześciu chwil.",
-    "W kabinie odpoczynku pojawiło się w ciągu tych sześciu chwil dokładnie dwóch różnych mężczyzn.",
-    "Przez całą noc granicę między klasą biznes a klasą premium przekroczono dokładnie dwa razy.",
-    "Między 01:20 a 01:50 nikt nie przeszedł między kuchnią środkową a klasą premium.",
-    "Między 02:14 a 02:30 nikt nie przeszedł między kuchnią środkową a klasą ekonomiczną.",
-    "Między 01:50 a 02:14 nikt nie przeszedł między klasą ekonomiczną a kuchnią tylną.",
-    "Między 02:30 a 02:50 dokładnie trzy osoby zostały w swoich strefach.",
-    "Między 02:50 a 03:10 dokładnie trzy osoby zostały w swoich strefach."
-   ],
-   "done": "==gPw9CPukmb0FGdz9GICWceiBybiBCL1RncvBXYyBybkBigFnmZhJHdgsWeyRXYQBiLsl2doNGIoNWe0BiegoWZkxbxhtGI3ByhEHGdz9GZgIYxnN7wtBSmETXYiJXZI5Dc84DcvwjLtVWarlnc0FGUgoHIsU3YzpWZp1GItlXbhNHItlHdgcHIsATN6IDMg8EIuU3aulnej9Gck9GIllmbpJWYrBydgUIxulmYhNFI6BCMzojMwAyTg4ycl5mepJGIll2chx2agcHItVmezVXZkFGVgoHIwUjOxADIPBiLpd2bCWcY6BiegsZxtl2agoHItF2cgEmbg0WYzBigFnnYgwGahREI5N2buBialRHI1dWhEn2YgcHI5pXYyBSe6JHV+AHP",
-   "facts": "=0lIuU3aulnej9Gck9GIh5WaiF2agATM6MDMgwSdr5We6N2bwR2bgEmbpJWYrBCM1ojMwACL1tmb5p3YvBHZvBSYulmYhtGIwMjOyADIsMXZupXaiBSYzFGbrBCNxojMwACLzVmb6lmYgE2chx2agATN6EDMgwycl5mepJGIhNXYstGIwIjOxADI6wGahRkIsIiLtVXatVmcwBSYzFGbrBCMxozMwACLh5mejlWbv52brVGIhNXYstGIwUjOyADIsEmbslHdgEWauh2Y1tGIwMjOyADIsEmbslHdgEWauh2Y1tGI0EjOyADIsEmbslHdgEWauh2Y1tGIwUjOxADIsEmbslHdgEWauh2Y1tGIwIjOxADI68mb1JnQiwiIuEmbslHdgEWauh2Y1tGIwEjOzADIsEmbslHdgEWauh2Y1tGIwUjOyADIsEmbslHdgEWauh2Y1tGIwMjOyADIsEmb6NWat9mbvtWZgE2chx2agQTM6IDMgwSYup3Yp12bu92alBSYzFGbrBCM1oTMwACLhd3brR2bytZxgEWauh2Y1tGIwIjOxADI6IXYrN3TiwiIuEmb6NWat9mbvtWZgE2chx2agATM6MDMgwSYuxWe0BSYp5GajV3agATN6IDMgwSYup3Yp12bu92alBSYzFGbrBCMzojMwACLh5mejlWbv52brVGIhNXYstGI0EjOyADIsE2dvtGZvJ3mFDSYp5GajV3agATN6EDMgwSYup3Yp12bu92alBSYzFGbrBCMyoTMwAiOhlGZh5kIsIiL1tmb5p3YvBHZvBSYulmYhtGIwEjOzADIsU3aulnej9Gck9GIh5WaiF2agATN6IDMgwSb1lWblJHcgE2chx2agAzM6IDMgwSYup3Yp12bu92alBSYzFGbrBCNxojMwACLh5mejlWbv52brVGIhNXYstGIwUjOxADIsEmbslHdgEWauh2Y1tGIwIjOxADI6sWeyRXYQJCLi4SY392ak9mcbWMIhlmboNWdrBCMxozMwACLtVXatVmcwBSYzFGbrBCM1ojMwACL1tmb5p3YvBHZvBSYulmYhtGIwMjOyADIsU3aulnej9Gck9GIh5WaiF2agQTM6IDMgwSb1lWblJHcgE2chx2agATN6EDMgwSb1lWblJHcgE2chx2agAjM6EDMgoTYulmYhNlIsIiLhlmbkVmeyBHIhlmboNWdrBCMxozMwACLhJ2byVGZyF2ZgATN6IDMgwSYp5GZlpncwBSYp5GajV3agAzM6IDMgwSYi9mclRmchdGI0EjOyADIsEWauRWZ6JHcgEWauh2Y1tGIwUjOxADIsMXZupXaiBSYzFGbrBCMyoTMwAiOh5WZMJCLi4ycl5mepJGIhNXYstGIwEjOzADIs0Wdp1WZyBHIhNXYstGIwUjOyADIsE2dvtGZvJ3mFDSYp5GajV3agAzM6IDMgwSb1lWblJHcgE2chx2agQTM6IDMgwycl5mepJGIhNXYstGIwUjOxADIsMXZupXaiBSYzFGbrBCMyoTMwAiO6NXdlRWYUJCLi4Sdr5We6N2bwR2bgEmbpJWYrBCMxozMwACLzVmb6lmYgE2chx2agATN6IDMgwycl5mepJGIhNXYstGIwMjOyADIsEWauRWZ6JHcgEWauh2Y1tGI0EjOyADIsEWauRWZ6JHcgEWauh2Y1tGIwUjOxADIsEmYvJXZkJXYnBCMyoTMwAiOh52b3lkIsIiLpU3aulnej9Gck9GIh5WaiF2aoASbll2a5JHdhBFI6BCM1ojMwAybgkGIFSsbpJWYTBiegAzM6IDMg8GIskycl5mepJGIhNXYstGKg0WZ6NXdlRWYUBiegATN6EDMg8GI6knehJHI5pnc0BSan9mgFHmeg0WZptmbvJYx6NGI6BSbhNHIh5GItF2cgIYx5JGIshWYEJyW"
-  },
-  "3": {
-   "t": "Osiem zeznań",
-   "story": "<p>Welc przesłuchał całą ósemkę jeszcze na lotnisku, w pokoju bez okien. Od każdego wziął trzy zdania i podpis.</p><p>Na marginesie zanotował, z kim ma do czynienia. Nie napisał, kto jest kim, tylko ilu: „Troje rzetelnych, dwoje przemiennych, dwoje stronniczych, jeden kłamca. Klucz do apteczki i kopertę wzięły dwie różne osoby, obie z załogi. Herbatę podał ten, kto był z nim wtedy sam”.</p>",
-   "rules": [
-    "<b>Rzetelny</b> mówi trzy zdania prawdziwe. Takich świadków jest troje.",
-    "<b>Kłamca</b> mówi trzy zdania fałszywe. Jest jeden.",
-    "<b>Przemienny</b> mówi na zmianę prawdę i fałsz, zaczynając od dowolnego: prawda, fałsz, prawda albo fałsz, prawda, fałsz. Jest ich dwoje.",
-    "<b>Stronniczy</b> kłamie zawsze, gdy mówi o sobie, i tylko wtedy. Jest ich dwoje.",
-    "Zdanie „o sobie” to wyłącznie zdanie w pierwszej osobie („byłam”, „nie wziąłem”). Każde inne liczy się jako zdanie o innych, nawet jeśli pośrednio dotyczy mówiącego.",
-    "Słowa „rzetelny”, „stronniczy” i pozostałe znaczą w zeznaniach dokładnie to, co powyżej.",
-    "Herbatę podano w jednej z trzech chwil, gdy Dahl był z kimś sam na sam. Podała ją ta właśnie osoba. Klucz i kopertę wzięły dwie różne osoby z załogi.",
-    "Zdania o tym, gdzie kto był, sprawdzisz w ustaleniach z etapu II."
-   ],
-   "clues": [],
-   "done": "=4DcvwjLwMjOyADIvBybuFGZvBHIZSMdhJmclhkPwxjPw9CPuoWZjlJxpdHIvdWZ6NWauBybkBSagwSZ3lnezJYxhZGIvJYx5JGIv5GZlpGIoNWeyN7w0tGI6BCLEWcYkpHIoNWZ6JHdg8GZgkJxpNHIhJYxh5me5pncQBiLh5WZMBSYCWcYyJWY6BSmETnclB3bL5Dc84DcvwjL5RGvFH2agcIxhJnYhpHICW8ZzOcbgUGbw9mcrBSasl2doNGIqVGdgQ2Tg4ShETnchdHdvBSmEvmejVGdwFGICWca3FGdz9megkGI3ASdklJx6JHI6BSarJXZ8WcYzFGcgEGbkBSeulncpB3chBigFH2a1p3Ug4icht2cPBigFXIxpp3dgo3Y1x2S+AHP",
-   "facts": "=0lIuAzM6IDMg8GIv5WYk9GcgkJx0FmYyVGSiwiIuEmblxEIhJYxhJnYhpHIZSMdyVGcvtGIsIXYrN3TgIYxFSca6dHIptmejVGdwFGIvRGI6NWdstkIsIiLh5WaiF2UgoTYj1WYCW8Sg4icht2cPBCL6NXdlRWYUBiO5p3Yp5mbvJHdTBiLv5WdyJEIsEmblxEI6kmbuVWatVmeyBFIuEWakFmTgwya5JHdhBFIsEmbvdXSgoTauxWZ0VmeSJyW"
-  },
-  "4": {
-   "t": "Wózek numer siedem",
-   "story": "<p>Po lądowaniu celnicy zaplombowali wózek numer siedem. Załoga trzymała w nim prywatne drobiazgi, każdy w swojej szufladzie.</p><p>Szuflad było osiem. W każdej leżał jeden przedmiot i jeden pasek papieru. Paski wycięto z tej samej kartki, zapisanej drobnym pismem Dahla. Na każdym była jedna tajemnica, bez nazwiska.</p><p>Ktoś znalazł czas, żeby rozdać je właścicielom. Każdy pasek trafił do szuflady osoby, której dotyczył.</p>",
-   "rules": [
-    "Szuflady mają numery od 1 (na samej górze) do 8 (na samym dole). „Wyżej” znaczy: niższy numer.",
-    "Każda szuflada ma jedną osobę, jeden przedmiot, jedną plombę i jedną tajemnicę. Nic się nie powtarza.",
-    "Klucz leżał w szufladzie osoby, która go wzięła. Pusta koperta leżała w szufladzie osoby, która ją zabrała. To wiesz z etapu III.",
-    "„Gdzieś między” nie znaczy „tuż obok”. Kolejność skrajnych szuflad jest dowolna.",
-    "„Różnica numerów” liczona jest w dowolną stronę.",
-    "Kilka poszlak nazywa ludzi przez to, co robili tej nocy. Pomogą ustalenia z poprzednich etapów."
-   ],
-   "clues": [
-    "Tajny ślub leżał gdzieś między białą plombą a szufladą osoby, która o 01:50 była z Dahlem sam na sam.",
-    "Różnica numerów zapalniczki i szuflady osoby, która o 02:50 była z Dahlem sam na sam, wynosi 4.",
-    "Talia kart leżała gdzieś między zieloną a czarną plombą.",
-    "Różnica numerów szuflady kłamcy i zatajonego wypadku wynosi 5.",
-    "Numery szuflady z zapalniczką i szuflady Iwony dają w sumie 9.",
-    "Gwizdek leżał wyżej niż pusta koperta.",
-    "Żółta plomba była gdzieś między tajnym ślubem a kluczem do apteczki.",
-    "Różnica numerów zielonej i niebieskiej plomby wynosi 5.",
-    "Szara plomba była gdzieś między podrobionymi badaniami a szufladą Tadeusza.",
-    "Talii kart nie było pod białą plombą.",
-    "Numer szuflady z gwizdkiem jest dwa razy większy niż numer szuflady z zapalniczką.",
-    "Szuflada osoby, która o 02:14 była w garderobie, zatajony wypadek i biała plomba to trzy różne szuflady.",
-    "Numery drugiego etatu i szuflady Nadii są oba parzyste albo oba nieparzyste.",
-    "Różnica numerów czerwonej i czarnej plomby wynosi 3.",
-    "Różnica numerów tajnego ślubu i rękawiczki wynosi 3.",
-    "Gwizdek i krewny w zarządzie leżeli w sąsiednich szufladach.",
-    "Różnica numerów filiżanki i handlu grafikami wynosi 4.",
-    "Rękawiczka leżała bezpośrednio nad pustą kopertą.",
-    "Niebieska plomba była wyżej niż drugi etat.",
-    "Różnica numerów filiżanki i długów karcianych wynosi 2.",
-    "Czarna plomba była wyżej niż fioletowa.",
-    "Numer tajnego ślubu jest dwa razy większy niż numer szarej plomby."
-   ],
-   "done": "+A3L84Seu9mcXBSeulmYhNFIhRWYsZWd6NHIvRlPwxjPw9CPu0JgiXWarNnchtWZsBSYp5WYkFmYgUmbvlmYvJHZvBnnAKOI6sWZzFGcgoWZp5GIr9mYPBiLZS8a6NXYwFGIFS8dvt2dpx2mFDydgEGdZScaul2dvBCLFSsYt9GbwBShE72bsVWa6BCZvBHIsUmeyN7wnBial1WYzBSYuBSYCWcY8WcZsBSYr5WY8WcaslmR+AHP",
-   "facts": "dJiL0FGdlBSanVnckBCLhd3b0VGbvlmZgwSY0JXZw92agEGdzVHcgwSYuVGTgoDOgEGZhxmZ1p3UiwiIuUWa6RWhErnchpHI3BSeudXZytGIsEmbyFmejBCLhtmejl2dhtWmELHIssWeyRXYQBiO3ASYkFGbmVneTJCLi4yalRWYwl3dgknbvpWY0FmegwSYrNXZpJWZp5GIssWZkpXa3dGIsEmbvdXSgojNgEGZhxmZ1p3UiwiIukWbhtWamFmcnBCblRmbhhGIsEmgFHWaiBCLhtmchRXYsBCLv5WdyJEI6UDIhRWYsZWd6NlIsIiLiVHbbWMI55mahRHIsEmbvdnclp3YgwCdyF2agEWasFGdgwSYpRWYOBiO0ASYkFGbmVneTJCLi4SZuFWajJXYrBSanVngFTGIsEGdCW8sDzbxgwSYrp3Yp5GbhBXY6BCL6NXdlRWYUBiOzASYkFGbmVneTJCLi4ydzO8ayF2ZlpHI0lXblpncwBCLhJXY6NHIso3Y1x2agwicht2cPBiOyASYkFGbmVneTJCLi4SYp5WYkFmYgUmbvlmYvJHZvBHIsEmbvxWZppHIsE2auFGvFnGbpZGIsEmbpJWYTBiOxASYkFGbmVneTJyW"
-  },
-  "5": {
-   "t": "Raport Welca",
-   "story": "<p>Raport ma jedną stronę, siedem ustaleń i jeden wniosek. Podpis jest równy, bez zawahania.</p><p>Masz już całą noc: kto gdzie był, kto kłamał i co leżało w szufladach. Dokładnie <b>jedno</b> z siedmiu ustaleń jest fałszywe. Wniosek nie jest ustaleniem, tylko skutkiem.</p>",
-   "done": "==gPw9CPu82ZhNWaoNEI3BSb5d3b0JXY0NHIll2chBHI5pncwBSdsVGdvhGI3BSmEn2cgEmb5p3YhpHIhtmejVGdgEmbwlJx0NXYOBiLbWca6RGIvRGIhRXYsBSYu9mcXBSYulmYhNlPwxjPp9CPu0JgibDoCLphiDqwx4JgiDiOtVWard3sDLYxvBCL1NXeyR2bgUWaj9mc3R2bgEmT+Iibi0zczFGbjBSa84DcvwjLHScmEn2dllmekBCajlGIhJYxhlWbgE2a0JXYL5Dc84DcvwjLrVmap5WasBSdp12mF/GI6Byb0lJxpNWe3BCLkFGbmVnezBybkBybu9GvF/mgFr3byBSZyN7w0tGIsk2azFGUg4SYshWYEBSarRnchtGIzlnck9GIvRHIhdWdyREIuE2YsV2Vg4SQgEGdu92ag82Zl5GdhdXeyBHI6BSaqNnblBHI1t2byBigFP7wwBigFHGdz9GZgMXaMBya5JHdhBFI1lmbllmbs92d6BybwBSZp5GZvdWe0BSY3RGI6U3dlxWZ6JHcgQ2sDf3bkByb0BSY6N3dyVWaQBiLll2cpB3cgcHIh1GIllmbgg2Y5J3sDT3agwSe6NWZ6JHIll2dkBSZ6NmezVmag8GdZScawlneyBHIptmejVGdg8GR+AHP+A3L84ybud3sDLHIFScauBCZvBHIZScazBigFH2cpBHZvBHIpBSZp12bkFWa3tZxgkJxkdXYyBXZp5GICWcYzlGch5EIucIxpxWet9Gcg0WauBydgkJxpNHICW8ZzOcbgUWauBSagkHVg82YgIHdzVmalJHItF2cg4WZ0BShEL2bzBCZlpncwBigFHWatByYsV2Vg4Sb1lWblJHcgUWazFGbrBydgIYxhR3cgsWeyRXYQBCMzojMwAyTg4iNgIXZtVnbgUWauVGbhR3c1BybCWceiBSZ3lnezJYxhZkPwxjPw9CPukGcbWMIHS8mF/2ZgUGvFDCL55WYu92alpncwBCLzlGTgsWeyRXYQBSblN2brBybnBigFnncrlneyBHIqVWaupbxzOMcgQXdulWbgEWajtZxllmekF2dEBiLZSMdhJmclhGI11GIhJYxhR2bwBCMzojMwAyTg4Sdr5We6N2bwR2bgUWaulmYhtGI3BybnVWauBSYuBSYCWcYrVmejBCNxojMwAyT+AHP+A3L84SZjpWaulGbgoWZuRWZqBydgwSZjRnchtGIqVmavd3cgEmbg8GdgIYxhlWbgwGahREIucIxyFGcvBSYrlHdvRGI11WZ6NGIsEGd5BHIllmbgQ3ap5GI1t2by1mgFP7wwBydg8mYgwSezpWZyBSZuN2buBSYCWcYyJGIpBCLCWcai9mck9GcgoWZqBymF/GdrBSZyN7w0tGIsg2YhlmbhRWYiBSYuBSYCWcY0FGbgU3avJHIk9EIuoWZ6J3bnBiehJ3bjBSYCWcYppHZpdHIh52bydFIh5WaiF2U+AHP"
-  }
- },
  "find": [
-  "O 02:14 w klasie biznes nie było nikogo z załogi.",
-  "W żadnej z sześciu chwil Nadia i Bruno nie byli w tej samej strefie.",
-  "Osoba, która wzięła klucz do apteczki, kłamie wyłącznie wtedy, gdy mówi o sobie.",
-  "Szuflada osoby, która zabrała kopertę, miała fioletową plombę.",
-  "Świadek, który skłamał w każdym zdaniu, był o 03:10 w kuchni środkowej.",
-  "W chwili, gdy podano herbatę, Patryk Lis był w kabinie odpoczynku.",
-  "Zapalniczka leżała bezpośrednio nad talią kart."
+  "O 01:50 Tadeusz i Dahl byli w tej samej strefie.",
+  "O 02:30 Lena była tuż przy wózku.",
+  "O 02:50 Iwona i Sabina były w tej samej strefie.",
+  "Oskar skłamał w swoim zeznaniu.",
+  "Koperta leżała tuż pod zapalniczką.",
+  "W chwili, gdy podano herbatę, Patryk był w kabinie odpoczynku."
  ],
  "concl": "Wniosek: herbatę z kroplami podał steward Patryk Lis. Wnoszę o rozwiązanie umowy ze skutkiem natychmiastowym. A. Welc",
- "sol": "=0XfiYjI6IybuJCLiEWauFGZhJmI6ISeodnIsISMiojIyRmIsISMiojIuVGa3JCLiMlI6IybodnI7pjI1ICL9JCdhRXZiojI4U2ciwiIhd3b0VGbvlmZiojI4wGciwiIhRnclB3brJiOigDdpJCLiwkI6ICOz9mIsISeudXZytmI6IyNlNnIsISYuJXY6NmI6IyNsBnIsISYrp3YpdXYrVmciojI3QXaiwiIQJiOiczcvJCLisWZkFGc5dnI6IiNlNnIsISYrNXZpJWZp5mI6IiNsBnIsIyalRmepd3ZiojI2QXaiwiIJJiOiYzcvJCLik2apZWYydmI6ISNlNnIsISYsFWaiJiOiUDbwJCLiE2ayFGdhxmI6ISN0lmIsIiQiojI1M3biwiIiVHbzJiOiQTZzJCLiEmbvdnclp3YiojI0wGciwiI5RnchtmI6ICN0lmIsIiTiojI0M3biwiIkJXY6FGaiojIzU2ciwiIhRHbvpnI6IyMsBnIsISYrp3Yp5GbhBXY6JiOiMDdpJCLiQlI6IyMz9mIsISarJXYnVmeiojIyU2ciwiIhJXY6NnI6IiMsBnIsIiejVHbrJiOiIDdpJCLi8kI6IiMz9mIsISYp5WYkFmYiojIxU2ciwiIh52bsVWa6JiOiEDbwJCLiE2auFmepxWamJiOiEDdpJCLiMlI6ISMz9mI7pjI0ICL9JCTiojIFJCLi8kI6ISQiwiIxIiOigkIsICWiojICRnIsIyUiojIPRnIsIiUiojIORnIsIiUiojIQRnIsIySiojITRnIsICWiojIMRnIsIyUiojIURnIsIiUiojIJRnI7pjIzICL9JyQiojI1clIsIyQiojI0clIsIyQiojIzclIsIiQiojIyclIsIiQiojIxclIsIiQiojIwclIsIiUiojI1IkIsISRiojI0IkIsIiWiojIzIkIsIiWiojIyIkIsIiWiojIxIkIsIiWiojIwIkIsIiWiojI18kIsIiWiojI08kIsIiWiojIz8kIsISRiojIy8kIsISRiojIx8kIsISTiojIw8kIsISRiojI14kIsIiWiojI04kIsISRiojIz4kIsISRiojIy4kIsISTiojIx4kIsISRiojIw4kIsIyQiojI1AlIsIyQiojI0AlIsIiUiojIzAlIsISRiojIyAlIsISRiojIxAlIsIiWiojIwAlIsISTiojI1MlIsIiUiojI0MlIsIyQiojIzMlIsIyQiojIyMlIsIiUiojIxMlIsIiUiojIwMlIsIySiojI1wkIsIyRiojI0wkIsIySiojIzwkIsIyRiojIywkIsIySiojIxwkIsIiQiojIwwkIsIiQiojI1QlIsIiUiojI0QlIsISTiojIzQlIsIiUiojIyQlIsIiQiojIxQlIsIiQiojIwQlIsIyQiojI1kkIsIiQiojI0kkIsIiQiojIzkkIsIySiojIykkIsIySiojIxkkIsIyRiojIwkkI7pjIyICL9JCNtkjI6IiQiwiI20COiojIQJCLiMTL3IiOi4kIsIyNtYjI6IyTiwiIx0SNiojITJCLiITL0IiOiQlIsICOtMjI6IyViwiIw0iMiojIMJCLiUTLxIiOikkI7pjIxIye",
- "hints": "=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ISMPJyWs0lIDJCLiAzTisFLdJySiwiIw8kIbxSXickIsICMPJyWs0lILJCLiUjTisFLdJyRiwiI14kIbxSXi0kIsICNOJyWs0lILJCLiQjTisFLdJyRiwiI04kIbxSXiMkIsIyMOJyWs0lICJCLiMjTisFLdJySiwiIz4kIbxSXickIsIyMOJyWs0lIaJCLiIjTisFLdJSTiwiIy4kIbxSXiIlIsIiMOJyWs0lIDJCLiIjTisFLdJiQiwiIy4kIbxSXiskIsIiMOJyWs0lIHJCLiIjTisFLdJyQiwiIx4kIbxSXiIkIsISMOJyWs0lILJCLiEjTisFLdJyRiwiIx4kIbxSXiMkIsICMOJyWs0lILJCLiAjTisFLdJyRiwiIw4kIbxSXiskIsISNQJyWs0lIHJCLiUDUisFLdJSTiwiI0AlIbxSXiskIsICNQJyWs0lIHJCLiQDUisFLdJyQiwiIzAlIbxSXiIkIsIyMQJyWs0lILJCLiMDUisFLdJyRiwiIzAlIbxSXiolIsIiMQJyWs0lINJCLiIDUisFLdJiUiwiIyAlIbxSXiMkIsIiMQJyWs0lICJCLiIDUisFLdJySiwiIyAlIbxSXickIsIiMQJyWs0lIDJCLiEDUisFLdJiQiwiIxAlIbxSXiskIsISMQJyWs0lIHJCLiEDUisFLdJyQiwiIwAlIbxSXiskIsICMQJyWs0lIHJCLiADUisFLdJiWiwiI1MlIbxSXiUkIsISNTJyWs0lILJCLiUzUisFLdJyRiwiI1MlIbxSXiolIsICNTJyWs0lINJCLiQzUisFLdJySiwiI0MlIbxSXickIsICNTJyWs0lIaJCLiMzUisFLdJSRiwiIzMlIbxSXi0kIsIyMTJyWs0lICJCLiMzUisFLdJySiwiIzMlIbxSXickIsIyMTJyWs0lIaJCLiIzUisFLdJSRiwiIyMlIbxSXi0kIsIiMTJyWs0lISJCLiIzUisFLdJiQiwiIyMlIbxSXiskIsIiMTJyWs0lIHJCLiIzUisFLdJiWiwiIxMlIbxSXiUkIsISMTJyWs0lINJCLiEzUisFLdJyQiwiIxMlIbxSXiskIsISMTJyWs0lIHJCLiEzUisFLdJiWiwiIwMlIbxSXiMkIsICMTJyWs0lILJCLiAzUisFLdJyRiwiIwMlIbxSXiolIsISNMJyWs0lIFJCLiUDTisFLdJSTiwiI1wkIbxSXiIlIsISNMJyWs0lIDJCLiUDTisFLdJiQiwiI1wkIbxSXickIsISNMJyWs0lIaJCLiQDTisFLdJSRiwiI0wkIbxSXi0kIsICNMJyWs0lISJCLiQDTisFLdJyQiwiI0wkIbxSXiIkIsICNMJyWs0lILJCLiQDTisFLdJiWiwiIzwkIbxSXiUkIsIyMMJyWs0lINJCLiMDTisFLdJiUiwiIzwkIbxSXiMkIsIyMMJyWs0lICJCLiMDTisFLdJyRiwiIzwkIbxSXiolIsIiMMJyWs0lIFJCLiIDTisFLdJSTiwiIywkIbxSXiIlIsIiMMJyWs0lIDJCLiIDTisFLdJiQiwiIywkIbxSXiskIsIiMMJyWs0lIaJCLiEDTisFLdJSRiwiIxwkIbxSXi0kIsISMMJyWs0lISJCLiEDTisFLdJyQiwiIxwkIbxSXiIkIsISMMJyWs0lIHJCLiEDTisFLdJiWiwiIwwkIbxSXiUkIsICMMJyWs0lINJCLiADTisFLdJiUiwiIwwkIbxSXiMkIsICMMJyWs0lILJCLiADTisFLdJySiwiI1QlIbxSXickIsISNUJyWs0lINJCLiQDVisFLdJySiwiI0QlIbxSXickIsICNUJyWs0lIaJCLiMDVisFLdJiQiwiIzQlIbxSXiskIsIyMUJyWs0lIHJCLiMDVisFLdJiWiwiIyQlIbxSXiUkIsIiMUJyWs0lINJCLiIDVisFLdJyQiwiIyQlIbxSXiIkIsIiMUJyWs0lILJCLiIDVisFLdJyRiwiIyQlIbxSXiolIsISMUJyWs0lIDJCLiEDVisFLdJySiwiIxQlIbxSXickIsISMUJyWs0lIDJCLiADVisFLdJySiwiIwQlIbxSXickIsICMUJyWs0lIaJCLiUTSisFLdJSRiwiI1kkIbxSXiskIsISNJJyWs0lIHJCLiUTSisFLdJiWiwiI0kkIbxSXiUkIsICNJJyWs0lINJCLiQTSisFLdJySiwiI0kkIbxSXickIsICNJJyWs0lIaJCLiMTSisFLdJSRiwiIzkkIbxSXi0kIsIyMJJyWs0lISJCLiMTSisFLdJyQiwiIzkkIbxSXiskIsIyMJJyWs0lIHJCLiMTSisFLdJiWiwiIykkIbxSXiUkIsIiMJJyWs0lINJCLiITSisFLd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"
+ "facts": [
+  "O 01:50 z Dahlem był sam na sam Tadeusz, o 02:30 Sabina, o 02:50 Patryk.",
+  "Herbatę podano o 02:30."
+ ],
+ "sol": "91nIQJiOiMjIsIyUiojIyICLiQlI6ISMisnOiUGdh1mIs0nI2IiOi8mbiwiIyIiOiIHZiwiIhlmbhRWYiJiOikHa3JCLiMlI6IybodnI7pjI2ICL9JSeudXZytmI6ISNlNnIsIyclR3buJiOiUDdpJCLiAlI6ISNz9mIsICdhRXZiojI0U2ciwiIhRnclB3brJiOiQDdpJCLiwkI6ICNz9mIsICZyFmehhmI6IyMlNnIsISYrp3Yp5GbhBXY6JiOiMDdpJCLiQlI6IyMz9mIsISYp5WYkFmYiojIyU2ciwiIhtmbhpXaslmZiojIyQXaiwiITJiOiIzcvJCLik2ayF2ZlpnI6ISMlNnIsIiejVHbrJiOiEDdpJCLi8kI6ISMz9mI7pjI1ICL9JyUiojIIJCLiYkI6IyTrJCLiAlI6IiTrJCLiAlI6ICTrJCLiAlI6ICUrJCLiYkI6IyUrJCLiAlI6ICVrJye6ICNiwSfiUTL5IiOiIkIsICNtEjI6IyTiwiIz0COiojIOJCLiITL2IiOikkIsIyNtMjI6ICTiwiI20iMiojIUJCLigTL3IiOiMlIsISMtQjI6ICUiwiIw0SNiojIXJye6IyMiwSfiUTL5IiOiAlIsICNtcjI6IiQiwiI20iNiojIPJCLiITLzIiOi4kIsIyMtgjI6ICTiwiIx0CNiojITJCLiATL1IiOiclI7pjIyICL9JCNtEjI6ICUiwiIx0CNiojITJCLiITL1IiOikkIsIyMtYjI6ICTiwiIw0yMiojIUJCLiUTLyIiOiclI7pjIxIye",
+ "hints": "=0XX91VXiknb3VmcrJCLiQTZzJyWs0lI552dlJ3aiwiIzU2cisFLdJSeudXZytmIsIiMlNnIbxSXiknb3VmcrJCLiETZzJyWs0lI0FGdlJCLiUTZzJyWs0lIkJXY6FGaiwiI1U2cisFLdJSYp5WYkFmYiwiI1U2cisFLdJSarJXYnVmeiwiI1U2cisFLdJCZyFmehhmIsISNlNnIbxSXiQmchpXYoJCLiQTZzJyWs0lIkJXY6FGaiwiIyU2cisFLdJCZyFmehhmIsISMlNnIbxSXiknb3VmcrJCLiMTZzJyWs0lI0FGdlJCLiMTZzJyWs0lIhlmbhRWYiJCLiMTZzJyWs0lIptmchdWZ6JCLiMTZzJyWs0lIhlmbhRWYiJCLiUTZzJyWs0lIhlmbhRWYiJCLiQTZzJyWs0lIhlmbhRWYiJCLiMTZzJyWs0lIhlmbhRWYiJCLiETZzJyWs0lI552dlJ3aiwiIyU2cisFLdJCdhRXZiwiIyU2cisFLdJCZyFmehhmIsIiMlNnIbxSXik2ayF2ZlpnIsIiMlNnIbtlOiUmIsIiL1ASYsRGIlpWY0N3b6BSZppHZFSseyFmegcHI552dlJ3Sg4yMgcHIpdWdCWMZgEGIsIDI3BShEPHIhlmbhRWYiByYZSca3BCL1ASagMDIsIDI5RWYsZWd6NHIFS8cgUmbs92Vg4SatF2Z1JYxkBCZh5GI8Wcd0BShEPHIhlmbhRWYCJiOiQnI7xSfd1lIptmchdWZ6JCLiUTZzJyWs0lIptmchdWZ6JCLiQTZzJyWs0lIptmchdWZ6JCLiMTZzJyWs0lIptmchdWZ6JCLiITZzJyWs0lI552dlJ3aiwiIxU2cisFLdJCdhRXZiwiIxU2cisFLdJCZyFmehhmIsISMlNnIbxSXiEWauFGZhJmIsISMlNnIbtlOiUmIsIiLxASekFGbmVnezBSaslnejBCLtVmejVHbrBiegknYvN3bgUIx6NWe09GZgk2ayF2ZlplI6ICdisHL91VXiMXZ09mbiwiI0QXaisFLdJyclR3buJCLiMDdpJyWs0lIzVGdv5mIsIiM0lmIbxSXiMXZ09mbiwiIxQXaisFLdJSY0JXZw92aiwiI1QXaisFLdJSYrp3Yp5GbhBXY6JCLiUDdpJyWs0lIhtmbhpXaslmZiwiI1QXaisFLdJiejVHbrJCLiUDdpJyWs0lIhtmbhpXaslmZiwiI1QXaisFLdJSYr5WY6lGbpZmIsICN0lmIbxSXiE2auFmepxWamJCLiMDdpJyWs0lIhtmbhpXaslmZiwiIxQXaisFLdJyclR3buJCLiIDdpJyWs0lIhRnclB3brJCLiIDdpJyWs0lIhtmejlmbsFGchpnIsIiM0lmIbxSXio3Y1x2aiwiIyQXaisFLdJiejVHbrJCLiUDdpJyWs0lI6NWdstmIsICN0lmIbxSXio3Y1x2aiwiIzQXaisFLdJiejVHbrJCLiIDdpJyWs0lIzVGdv5mIsISM0lmIbxSXiEGdyVGcvtmIsISM0lmIbxSXiE2a6NWauxWYwFmeiwiIxQXaisFLdJSYr5WY6lGbpZmIsISM0lmIbtlOiUmIsIiL1ASZqFGdz9megU3clR3buBSYsREIuIDI3BSYr5WY8WcaslmZgEGIsEDI3BCdzVmago3Y1x2agMWmEn2dgwSNgkGIyACLxASekFGbmVnezBShEPHIl5GbvdFIu0WZ6NWdstGIk9Gcgwbx1RHI5xbxlxGIhtmbhxbxpxWaGJiOiQnI7xSfd1lI0FGdlJCLiUTZzJyWs0lI0FGdlJCLiMTZzJyWs0lI0FGdlJCLiITZzJyWs0lI0FGdlJCLiETZzJyWs0lI552dlJ3aiwiI0U2cisFLdJCZyFmehhmIsICNlNnIbxSXiEWauFGZhJmIsICNlNnIbxSXik2ayF2ZlpnIsICNlNnIbtlOiUmIsIiL0ASekFGbmVnezBSaslnejBCLFSMdyVGcvtGI6BSei92cvBSe6NWe09GZgQXY0VGIpdWdyRkI6ICdisHL91VXiEGdyVGcvtmIsISN0lmIbxSXiEGdyVGcvtmIsIyM0lmIbxSXiEGdyVGcvtmIsIiM0lmIbxSXiEGdyVGcvtmIsISM0lmIbxSXiMXZ09mbiwiI0QXaisFLdJSYrp3Yp5GbhBXY6JCLiQDdpJyWs0lIhtmbhpXaslmZiwiI0QXaisFLdJiejVHbrJCLiQDdpJyWs0lIhtmejlmbsFGchpnIsISN0lmIbxSXiE2a6NWauxWYwFmeiwiI0QXaisFLdJSYrp3Yp5GbhBXY6JCLiIDdpJyWs0lIhtmejlmbsFGchpnIsISM0lmIbxSXiMXZ09mbiwiIzQXaisFLdJSY0JXZw92aiwiIzQXaisFLdJSYr5WY6lGbpZmIsIyM0lmIbxSXio3Y1x2aiwiIzQXais1W6ISZiwiIuQDIllmekFGbmVnezBydgwShEnmbgQ2bwBCvFXHdgEGdyVGcvtGIhBCLzASZppHZhxmZ1p3cgcHIsEmezVXZkFGVgUHI0NXZqBSYrp3Yp5GbhBXYaJiOiQnI7xSfd1lIQJCLiQzcvJyWs0lIQJCLiMzcvJyWs0lIQJCLiIzcvJyWs0lIQJCLiEzcvJyWs0lIMJCLiUzcvJyWs0lIUJCLiUzcvJyWs0lITJCLiUzcvJyWs0lIPJCLiUzcvJyWs0lIMJCLiUzcvJyWs0lIMJCLiMzcvJyWs0lIMJCLiIzcvJyWs0lIMJCLiEzcvJyWs0lIQJCLiQzcvJyWs0lIUJCLiQzcvJyWs0lITJCLiQzcvJyWs0lIPJCLiQzcvJyWs0lITJCLiUzcvJyWs0lITJCLiQzcvJyWs0lITJCLiMzcvJyWs0lITJCLiEzcvJyWs0lIQJCLiIzcvJyWs0lIMJCLiIzcvJyWs0lIUJCLiIzcvJyWs0lIPJCLiIzcvJyWbpjIlJCLi4SNgsWeyRXYQBSYgwCNgEWbgEmblxEIuIDIZSMZhxmZ1p3cgEWbgMWmEn2dgwiezVXZkFGVgwbxp5GIqVGvFn3dgQ3clpGIh5WaiF2UiojI0Jyes0XXdJCViwiI1M3bisFLdJCViwiI0M3bisFLdJCViwiIyM3bisFLdJCViwiIxM3bisFLdJCUiwiIzM3bisFLdJCTiwiIzM3bisFLdJyUiwiIzM3bisFLdJyTiwiIzM3bis1W6ISZiwiIuMDIh1GI6NXdlRWYUBiLoNWauRWZpNXhEPHIoN2sDfHZgg2Yp5GIhxGZgknYvJYxrFmciFmegwSbp5GIkFmbgEmgFnnYgEmbpJWYTBSYgwCNgIYxhlWbgo3c1VGZhRFI5JWekdEIuoWZ8Wce3BSYuVGTgwSekFGbmVnezBSZp5GZll2cFS8cgcIxllWbgUIx6NXdtBya5JHdhBFIpBSYuVGTiojI0Jyes0XXdJSYrp3Yp5GbhBXY6JCLiIDdpJyWs0lITJCLiUzcvJyWs0lIUJCLiIzcvJyWbpjIlJCLi4CNg8mYsFGIzAyYZSca3BSYtBiezVXZkFGVg4SYyF2az9EI0NXZqBSMgEGZhxmZ1p3cgEGIso3c1VGZhRFI8WcauBialxbx5dHI0NXZqBSYulmYhNlI6ICdisHL91VXiE2a6NWauxWYwFmeiwiIxQXaisFLdJSY0JXZw92aiwiIxQXaisFLdJSYrp3Yp5GbhBXY6JCLiUDdpJyWs0lIUJCLiUzcvJyWbpjIlJCLi4SNgkHZhxmZ1p3cgEWbgUWauBiezVXZkFGVg4SYuRWZqBSZ6NmezVmagcIx5JGIjlJxpdHIpNXdtBShETWYsZWd6NHIvdWZqBCZvBFIuEmezVXZkFGVgUHI0NXZqBSYrp3Yp5GbhBXY6BSYgwShEvmejlmbsFGchpHIk9Gcgwbx1RHI5xbxlxGIhRnclB3bLJiOiQnI7xSfd1lIPJCLiUzcvJyWs0lIPJCLiQzcvJyWs0lIPJCLiMzcvJyWs0lIPJCLiIzcvJyWs0lIQJCLiEzcvJyWs0lIMJCLiEzcvJyWs0lIUJCLiEzcvJyWs0lITJCLiEzcvJyWbpjIlJCLi4ybnVmagQ3clpGIxASYkFGbmVneTBiLyF2az9EICWceiBiallmbkVmeyBHIp5GajV3agcHI6ATN6IDMgoHIuFGbQJiOiQnI7tlOiUjIs0Vfd1lIGJCLiw0aisFLdJiRiwiIQtmIbxSXiYkIsICVrJyWs0lIQJCLiM1ais1W6ISZiwiIukJxkdXYyBHIFSca3N7wtBSYuVGTgkGIrlnc0FGUgwiezVXZkFGVg4SZp1WYCW8agEmczOMdrBCLFSsYvN3bgUIxnVnckBCdzVmagEmbvByb0ByYZSca3BCLh5WaiF2UgEmgFHGZvBHIZSMdhJmclhkI6ICdisHL91VXiQlIsICSis1W6ISZiwiIuEmbpJWYTBSZqFGdz9megwSYkFGck9GI6NXdlRWYUBiLlp2byRHI1d3bupHItVmcht2cPBiWg4Sar5WY8WcaslmZgEmgFHWa6RWa3BSZp5GI0EjOyADIvBSYyN7w0tGIsEmblxEIllWbhJYxrBSago3c1VGZhRFIllWbhJYxrBSekVGdXBiLwUjOxADIvBiezVXZkFGVgIYxhR2bwBSmETXYiJXZoBSZ8WMIswbxzOsgFHmWiojI0Jyes0XXdJCUiwiIIJyWbpjIlJCLi4SYkFGck9GIrlnc0FGUg4SZq92dkBCajlGI0NXZqBSYgwydzO8YtFmgFvGIlp2byRHIvRHItVmcht2cPBiWg4Sar5WY8WcaslmZgUmejp3clpGIvJYx5JGIllmbgAzM6IDMg8GIvJGIsEmbpJWYTBSZp1WYCW8agkGIrlnc0FGUgUWatFmgFvGI5RWZ0dFIuATN6IDMg8GIvJXZpB3bkBCLrlnc0FGUgIYxhR2bwBSmETXYiJXZoBSZ8WMIswbxzOsgFHmWiojI0Jyes0XXdJiRiwiIOtmIbtlOiUmIsIiLZSMZ3FmcwBSa3N7wNBiLzVmb6lmYgUWazFGbrBydgUXajtZxqVmeyBHI3BiOpd3sD3GIllmekdGIs0WY0BSZp5GZhJYxr9GZgkJxpRWYOBSZqVneht2bwBCMzojMwAieg4WYsBlI6ICdisHL91VXiAlIsIyTrJyWbpjIlJCLi4SZp1WYCW8Sg4ial5Gb5RHI3BSZp5GIsoWZp5GZlpncwBSauh2Y1tGI3BigFnnYgIXYrN3Tg4CM1ojMwAieg4WYsBHIh5GIqlneypWYaJiOiQnI7tlOiQjIs0VfiMTL4IiOiQXYiwiIOJiOiAnIs01W6ISZiwiIuUWau1Wds92agoWZ0BydgkmbhBSZppHZZSseyBSb5RHI3ByhEHGdzBCvFXnagUGvF/WbgUWauBSeu5WagQ3ap5EIuQEIh5Wb1x2brBCL4ACZFSseyBiOlx2bwBybuRWZqBybrxWe0BybCWcY0N3b6BSapRWYOBSYsRkI6ICdisHL9JCNtEjI6ICdhJCLi8kI6ICciwSXdJCNtgjIsIiTis1W6ISZiwiIuUWau1Wds92agoWZ0BydgkmbhBSZppHZZSseyBSb5RHI3ByhEHGdzBCvFXnagUGvF/WbgUWauBSeu5WagQ3ap5EIuUEIh5Wb1x2brBCLxACZFSseyBiOlx2bwBybuRWZqBybrxWe0BybCWcY0N3b6BSYyF2az9EIhxGRiojI0Jyes0XXiETL6MGZ6IkOyJCLi8kIsIiZislOi0mIs0VXiMTLxICLi8kIbtlOiUmIsIiLlx2bwBSMgUmahR3cvpHIhJXYrN3TgEGbEBiLh52buVncCBCZvByb3VGbgEmbgkJxu1Wds92agIYx5JGIyF2az9EI6k2dzOcbgE2ahxmez9GcgEGIsUWauFGbwBSYuBCvFXnagk2b0NHIv5WdyJkI6ICdisHL9JSNtkjI6ICdhJCLiIkI6ICciwSXbpjIlJCLi4SZp5Wb1x2brBialRHI3BSauFGIllmeklJx6JHItlHdgcHIHScY0NHI8WcdqBSZ8W8btBSZp5GI55mbpBCdrlmTg4iRgEmbtVHbvtGIskDIkVIx6JHI6UGbvBHIv5GZlpGIvtGb5RHIvJYxhR3cvpHIh52buVncCBSYsRkI6ICdisHL91lI1MkIsIiQiwiIsJyW6ISbiwSXdJCNtkjIsIiQis1W6ISZiwiIu8mb1JnQg82aslHdgwbx1pGItFGdgUma1NXYwBiYzO8cvBCajl2a0NXe6N3dgoHIhBCLHScY0NHIpNXdtBymF/GdrBiRgUWau1Wds92agclI6ICdisHL9JCOtcjI6ICdhJCLiMlI6ICciwSXbpjIlJCLi4SZp5Wb1x2brBialRHI3BSauFGIllmeklJx6JHItlHdgcHIHScY0NHI8WcdqBSZ8W8btBSZp5GI55mbpBCdrlmTg4ySgEmbtVHbvtGIscDIkVIx6JHI6UGbvBHIv5GZlpGIvtGb5RHIvJYxhR3cvpHI55WaiF2UgEGbEJiOiQnI7xSfdJCODJCLiMlIsICbislOi0mIs0VXiUTL3ICLiMlIbxSXiQTL3ICLiMlIbtlOiUmIsIiLh5WaiF2Ug82aslHdgwbx1pGItFGdgUma1NXYwBiYzO8cvBCajl2a0NXe6N3dgoHIhBCLHScY0NHIpNXdtBymF/GdrBySgUWau1Wds92agclI6ICdisHL9JyNtMjI6ICdhJCLiwkI6ICciwSXbpjIlJCLi4SZp5Wb1x2brBialRHI3BSauFGIllmeklJx6JHItlHdgcHIHScY0NHI8WcdqBSZ8W8btBSZp5GI55mbpBCdrlmTg4CSgEmbtVHbvtGIsMDIkVIx6JHI6UGbvBHIv5GZlpGIvtGb5RHIvJYxhR3cvpHI55WZMBSYsRkI6ICdisHL91lI3MkIsICTiwiIsJyW6ISbiwSXdJCOtMjIsICTisFLdJSNtMjIsICTisFLdJyMtMjIsICTis1W6ISZiwiIuEmblxEIvtGb5RHI8WcdqBSbhRHIlpWdzFGcgI2sDP3bgg2YptGdzlnezdHI6BSYgwyhEHGdzBSazVXbgsZxvR3aggEIllmbtVHbvtGIXJiOiQnI7xSfdJSMtozYkpjQ6InIsIyTiwiImJyW6ISbiwSXdJSNtEjIsIyTis1W6ISZiwiIuEGbvBHIyAShErWY0N3b6BSYyF2az9EIhxGRg4SYu9mb1JnQgQ2bg82dlxGIh5GIZSsbtVHbvtGICWceiBicht2cPBiOpd3sD3GIhtWYsp3cvBHIhBCLhx2bwBiMg82aslHdgwbx1pGIh1GIv5WdyJkI6ICdisHL91VXigTL5ICLiIkIbxSXicTL5ICLiIkIbxSXiMTL5ICLiIkIbtlOiUmIsIiLhx2bwBiMgUIxqFGdz9megEmbv5WdyJEIhxGRg4SYu9mb1JnQgQ2bg82dlxGIh5GIZSsbtVHbvtGICWceiBicht2cPBiOpd3sD3GIhtWYsp3cvBHIhBCLhx2bwByMg82aslHdgwbx1pGIh1GIyF2az9kI6ICdisHL9JiMtYjI6ICdhJCLikkI6ICciwSXdJyMtYjIsIiTis1W6ISZiwiIuUWau1Wds92agoWZ0BydgkmbhBSZppHZZSseyBSb5RHI3ByhEHGdzBCvFXnagUGvF/WbgUWauBSeu5WagQ3ap5EIuUWajtZxqVmeyBHIldXZsBCL2ACZFSseyBiOlx2bwBybuRWZqBybrxWe0BybCWcY0N3b6BSeu92dJBSYsRkI6ICdisHL91VXiITL4ICLikkIbtlOiUmIsIiLlx2bwBSMgUmahR3cvpHI552b3lEIhxGRg4ShE72b3lEIhpHIkVIx6JHIhJYx5JGIh5WaiF2UgoTa3N7wtBSYrFGb6N3bwBSYgwSYs9GcgMDIvtGb5RHI8WcdqBSYtBSYulmYhNlI6ICdisHL9JiNtIjI6ICdhJCLiQlI6ICciwSXdJiNtkjIsIiQisFLdJiNtEjIsIyTisFLdJiNtgjIsIiTisFLdJiNtYjIsIiTisFLdJiNtcjIsIyUis1W6ISZiwiIuUWau1Wds92agoWZ0BydgkmbhBSZppHZZSseyBSb5RHI3ByhEHGdzBCvFXnagUGvF/WbgUWauBSeu5WagQ3ap5EIuUWajtZxqVmeyBHIldXYyBHIsIDIkVIx6JHI6UGbvBHIv5GZlpGIvtGb5RHIvJYxhR3cvpHIhp3c1VGZhRFIhxGRiojI0Jyes0XXiIzQiwiIJJCLiwmIbpjItJCLd1lIy0SMiwiIPJyWs0lIy0COiwiIOJyWs0lIy0iNiwiIOJyWs0lIy0iMiwiIUJyWbpjIlJCLi4yhEHGdzByYZSca3BSbhRHIlxbxv1GIllmbgknbulGI0tWaOBiL1l2YbWsalpncwBSb5dXZsBydgUIx8WcZsBSeu92dJBSYs9GcgU2dpxGvF/WbgUWarR3c5p3cXJiOiQnI7xSfdJiMSJCLiQlIsICbislOi0mIs0VXiYTL4ICLiQlIbxSXiITL4ICLiQlIbxSXiYTL2ICLiQlIbxSXiITL2ICLiQlIbtlOiUmIsIiL6NXdlRWYUBybrxWe0BCvFXnag0WY0BSZqV3chBHIiN7wz9GIoNWarR3c5p3c3BiegEGIscIxhR3cgk2c11GIbW8b0tGIyASZppHZZSseyByViojI0Jyes0XXiEjUiwiIPJCLiwmIbpjItJCLd1lI40COiwiIPJyWbpjIlJCLi4icht2cPBybrxWe0BCvFXnag0WY0BSZqV3chBHIiN7wz9GIoNWarR3c5p3c3BiegEGIscIxhR3cgk2c11GIbW8b0tGIxASZppHZZSseyByViojI0Jyes0XXicjUiwiITJCLiwmIbpjItJCLd1lI40yNiwiIOJyWs0lI20yNiwiIOJyWs0lI10yNiwiIOJyWs0lI00yNiwiIOJyWs0lI20yNiwiIUJyWbpjIlJCLi4yhEHGdzByYZSca3BSbhRHIlxbxv1GIllmbgknbulGI0tWaOBiL3ASZppHZZSseyBydgUIx8WcZsBSeulmYhNFIhx2bwBSZ3lGb8W8btBSZptGdzlnezdlI6ICdisHL91lI5IlIsIiQiwiIsJyW6ISbiwSXdJCOtkjIsIyTisFLdJyNtkjIsIyTisFLdJiNtkjIsIyTisFLdJSNtkjIsIyTisFLdJCNtkjIsIyTisFLdJyMtkjIsIyTisFLdJiMtkjIsIyTisFLdJCOtkjIsIyUisFLdJyNtkjIsIyUisFLdJiNtkjIsIyUisFLdJSNtkjIsIyUisFLdJCNtkjIsIyUisFLdJyMtkjIsIyUis1W6ISZiwiIucIxhR3cgMWmEn2dg0WY0BSZ8W8btBSZp5GI55mbpBCdrlmTg4SOgUWa6RWmErncgcHIFSMvFXGbgEmbv5WdyJEIhx2bwBSZ3lGb8W8btBSZptGdzlnezdlI6ICdisHL91lIzIlIsICTiwiIsJyW6ISbiwSXdJiNtMjIsICVisFLdJiMtMjIsICVis1W6ISZiwiIucIxhR3cgMWmEn2dg0WY0BSZ8W8btBSZp5GI55mbpBCdrlmTg4yMgUWa6RWmErncgcHIFSMvFXGbgknblxEIhx2bwBSZ3lGb8W8btBSZptGdzlnezdlI6ICdisHL91lIzojckpTS6InIsIiQiwiImJyW6ISbiwSXdJCOtcjIsIiQisFLdJiNtcjIsIiQisFLdJSNtcjIsIiQisFLdJCNtcjIsIiQis1W6ISZiwiIuw2sDDHI2ASZqFGdz9megEmbv5WdyJEIhxGRg4ShE72b3lEIhpHI5RWmErncgkneyRHICWceiBybuVncCBiOpd3sD3GIhtWYsp3cvBHIhBCLhx2bwBiMg82aslHdgwbx1pGIh1GIh52b3lkI6ICdisHL91VXiQTL4ICLiwkIbxSXiMTL4ICLiwkIbxSXigTL3ICLiwkIbxSXiUTL3ICLiwkIbxSXiQTL3ICLiwkIbxSXiMTL2ICLiwkIbxSXigTLyICLiwkIbxSXiUTLyICLiwkIbtlOiUmIsIiLhx2bwBCNgUIxqFGdz9megknblxEIhxGRg4ShE7WZMBSY6BCZFSseyBigFnnYgsWeyRXYQBiOpd3sD3GIhtWYsp3cvBHIhBCLllmbhxGcgEmbgwbx1pGIp9GdzBya5JHdhBlI6ICdisHL9JSMtQjI6ICdhJCLiAlI6ICciwSXdJSMtkjIsIiQisFLdJSMtkjIsIyTisFLdJCOtQjIsIyTisFLdJyNtQjIsIyTisFLdJSMtgjIsIiTisFLdJyNtQjIsISSisFLdJSMtgjIsICTisFLdJCNtQjIsICTisFLdJyMtQjIsICTisFLdJSMtMjIsICTisFLdJiMtQjIsICVisFLdJSMtkjIsIyUis1W6ISZiwiIuUWau1Wds92agoWZ0BydgkmbhBSZppHZZSseyBSb5RHI3ByhEHGdzBCvFXnagUGvF/WbgUWauBSeu5WagQ3ap5EIuIEIh5Wb1x2brBCL0ACZFSseyBiOlx2bwBybuRWZqBybrxWe0BybCWcY0N3b6BSYrlnc0FGUgEGbEJiOiQnI7xSfd1lI40SOiwiIQJyWs0lI30SOiwiIQJyWs0lI20SOiwiIQJyWs0lI10SOiwiIQJyWs0lI00SOiwiIQJyWs0lIz0SOiwiIQJyWs0lIy0SOiwiIQJyWs0lIx0SOiwiIQJyWs0lI40COiwiIQJyWs0lI20COiwiIQJyWs0lI00COiwiIQJyWs0lIz0COiwiIQJyWs0lIy0COiwiIQJyWs0lIx0COiwiIQJyWs0lI40yNiwiIQJyWs0lI20yNiwiIQJyWs0lI10yNiwiIQJyWs0lI00yNiwiIQJyWs0lI20iNiwiIQJyWs0lIz0iNiwiIQJyWs0lIy0iNiwiIQJyWs0lI40CNiwiIQJyWs0lI30CNiwiIQJyWs0lI00CNiwiIQJyWs0lIz0CNiwiIQJyWs0lIy0CNiwiIQJyWs0lI40yMiwiIQJyWs0lI30yMiwiIQJyWs0lI20yMiwiIQJyWs0lI10yMiwiIQJyWs0lIz0yMiwiIQJyWs0lIy0yMiwiIQJyWs0lIx0yMiwiIQJyWs0lI40iMiwiIQJyWs0lI20iMiwiIQJyWs0lI10iMiwiIQJyWs0lIy0iMiwiIQJyWs0lI20SMiwiIQJyWs0lI10SMiwiIQJyWs0lI00SMiwiIQJyWs0lIz0SMiwiIQJyWs0lIy0SMiwiIQJyWs0lIx0SMiwiIQJyWbpjIlJCLi4yhEnnYg0WY0BigFf2sD3GIrlnc0FGUg82aslHdgk2ZvJYxhpHIkN7wytZxvB3Ug4Sdr5We6N2bwR2bgUWaulmYhtGI3BSbhNHIh5GItF2cgsZxtl2agoHICWceiBCboFGRiojI0Jyes0XXiQXarpTdiwiIPJCLiYmIbpjItJCLd1lI20COiwiIPJyWs0lI00COiwiIPJyWs0lIz0COiwiIPJyWs0lIy0COiwiIPJyWs0lIx0COiwiIPJyWs0lI40yNiwiIPJyWs0lI20yNiwiIPJyWs0lI10yNiwiIPJyWs0lI00yNiwiIPJyWs0lI20iNiwiIPJyWs0lIz0iNiwiIPJyWs0lIy0iNiwiIPJyWs0lI00CNiwiIPJyWs0lIz0CNiwiIPJyWs0lIy0CNiwiIPJyWs0lIx0CNiwiIPJyWs0lI40yMiwiIPJyWs0lI30yMiwiIPJyWs0lI20yMiwiIPJyWs0lI10yMiwiIPJyWs0lIz0yMiwiIPJyWs0lIy0yMiwiIPJyWs0lIx0yMiwiIPJyWs0lI40iMiwiIPJyWs0lI20iMiwiIPJyWs0lI10iMiwiIPJyWs0lIy0iMiwiIPJyWs0lIx0SMiwiIPJyWbpjIlJCLi4CbzOMcgYTMgUmahR3cvpFIu0JginmboNWdrBiegsZxqVmczOMdrBydgIYx5JmnAKOI6IXYrN3TiojI0Jyes0XXiQXYlNnO1JCLiwkIsIiZislOi0mIs0VXigTL5ICLiwkIbxSXicTL5ICLiwkIbxSXiYTL5ICLiwkIbxSXiUTL5ICLiwkIbxSXiQTL5ICLiwkIbxSXiMTL5ICLiwkIbxSXiITL5ICLiwkIbxSXiETL5ICLiwkIbxSXigTL4ICLiwkIbxSXiYTL4ICLiwkIbxSXiITL4ICLiwkIbxSXiYTL3ICLiwkIbxSXiYTL2ICLiwkIbxSXiITL2ICLiwkIbxSXigTL0ICLiwkIbxSXicTL0ICLiwkIbxSXiITL0ICLiwkIbxSXiETL0ICLiwkIbxSXiYTLzICLiwkIbxSXiITLzICLiwkIbxSXiYTLyICLiwkIbxSXiITLyICLiwkIbxSXiYTLxICLiwkIbxSXiUTLxICLiwkIbxSXiQTLxICLiwkIbxSXiMTLxICLiwkIbxSXiITLxICLiwkIbxSXiETLxICLiwkIbtlOiUmIsIiLsN7wwBiNxASZqFGdz9mWg4SnAKedsVGdvZGI3BSYCWcYppHZll2ceCo4goTYuVGTiojI0Jyes0XXiEjOyRmOJpjciwiITJCLiYmIbpjItJCLd1lIy0SOiwiITJyWs0lI40COiwiITJyWs0lI20COiwiITJyWs0lI00COiwiITJyWs0lIz0COiwiITJyWs0lIy0COiwiITJyWs0lIx0COiwiITJyWs0lI20iNiwiITJyWs0lIz0iNiwiITJyWs0lIy0iNiwiITJyWs0lI40CNiwiITJyWs0lI30CNiwiITJyWs0lI00CNiwiITJyWs0lIz0CNiwiITJyWs0lIy0CNiwiITJyWs0lIx0CNiwiITJyWs0lI40yMiwiITJyWs0lI30yMiwiITJyWs0lI20yMiwiITJyWs0lI10yMiwiITJyWs0lIz0yMiwiITJyWs0lIy0yMiwiITJyWs0lIx0yMiwiITJyWs0lI40iMiwiITJyWs0lI20iMiwiITJyWs0lI10iMiwiITJyWs0lIy0iMiwiITJyWs0lI20SMiwiITJyWs0lI10SMiwiITJyWs0lI00SMiwiITJyWs0lIz0SMiwiITJyWs0lIy0SMiwiITJyWs0lIx0SMiwiITJyWbpjIlJCLi4CbzOMcgETMgUmahR3cvpHI55WaiF2UgEGbEBiLFSsbvdXSgEmegQWhErncgEmgFnnYgEmbpJWYTBiOpd3sD3GIhtWYsp3cvBHIhBCLhx2bwByMg82aslHdgwbx1pGIh1GIh52b3lkI6ICdisHL91lIzojckpTS6InIsIiQiwiImJyW6ISbiwSXdJiMtkjIsIiQisFLdJCOtgjIsIiQisFLdJiNtgjIsIiQisFLdJCNtgjIsIiQisFLdJyMtgjIsIiQisFLdJiMtgjIsIiQisFLdJSMtgjIsIiQisFLdJiNtYjIsIiQisFLdJyMtYjIsIiQisFLdJiMtYjIsIiQisFLdJCOtQjIsIiQisFLdJyNtQjIsIiQisFLdJCNtQjIsIiQisFLdJyMtQjIsIiQisFLdJiMtQjIsIiQisFLdJSMtQjIsIiQisFLdJCOtMjIsIiQisFLdJyNtMjIsIiQisFLdJiNtMjIsIiQisFLdJSNtMjIsIiQisFLdJyMtMjIsIiQisFLdJiMtMjIsIiQisFLdJSMtMjIsIiQisFLdJCOtIjIsIiQisFLdJiNtIjIsIiQisFLdJSNtIjIsIiQisFLdJiMtIjIsIiQisFLdJiNtEjIsIiQisFLdJSNtEjIsIiQisFLdJCNtEjIsIiQisFLdJyMtEjIsIiQisFLdJiMtEjIsIiQisFLdJSMtEjIsIiQis1W6ISZiwiIuw2sDDHIxEDIlpWY0N3b6BSYu9mb1JnQgEGbEBiLFSsbvdXSgEmegkHZZSseyBSe6JHdgIYx5JGIv5WdyJEI6k2dzOcbgE2ahxmez9GcgEGIsEGbvBHIzAybrxWe0BCvFXnagEWbgEmbvdXSiojI0Jyes0XXiUke6UnIsIiTiwiImJyW6ISbiwSXdJCOtkjIsIiTisFLdJyNtkjIsIiTisFLdJiNtkjIsIiTisFLdJSNtkjIsIiTisFLdJCNtkjIsIiTisFLdJyMtkjIsIiTisFLdJiMtkjIsIiTisFLdJSMtkjIsIiTisFLdJCOtgjIsIiTisFLdJCOtQjIsIiTisFLdJyNtQjIsIiTisFLdJCNtQjIsIiTisFLdJyMtQjIsIiTisFLdJiMtQjIsIiTisFLdJSMtQjIsIiTisFLdJCOtMjIsIiTisFLdJyNtMjIsIiTisFLdJiNtMjIsIiTisFLdJSNtMjIsIiTisFLdJyMtMjIsIiTisFLdJiMtMjIsIiTisFLdJSMtMjIsIiTisFLdJCOtIjIsIiTisFLdJiNtIjIsIiTisFLdJSNtIjIsIiTisFLdJiMtIjIsIiTisFLdJiNtEjIsIiTisFLdJSNtEjIsIiTisFLdJCNtEjIsIiTisFLdJyMtEjIsIiTisFLdJiMtEjIsIiTisFLdJSMtEjIsIiTis1W6ISZiwiIuw2sDDHIyEDIlpWY0N3baBiLdCo4qVmb6NWat9mbvtWZgUWazFGbrBydgEmgFnnYeCo4goTYpRWYOJiOiQnI7xSfdJSZsNXahpTdiwiIUJCLiYmIbpjItJCLd1lI40SOiwiIUJyWs0lI30SOiwiIUJyWs0lI20SOiwiIUJyWs0lI10SOiwiIUJyWs0lI00SOiwiIUJyWs0lIz0SOiwiIUJyWs0lIy0SOiwiIUJyWs0lIx0SOiwiIUJyWs0lI40COiwiIUJyWs0lI00COiwiIUJyWs0lIz0COiwiIUJyWs0lIx0COiwiIUJyWs0lI40yNiwiIUJyWs0lI10yNiwiIUJyWs0lI00yNiwiIUJyWs0lIz0iNiwiIUJyWs0lI40CNiwiIUJyWs0lI30CNiwiIUJyWs0lI00CNiwiIUJyWs0lIz0CNiwiIUJyWs0lIx0CNiwiIUJyWs0lI40yMiwiIUJyWs0lI30yMiwiIUJyWs0lI10yMiwiIUJyWs0lIz0yMiwiIUJyWs0lIx0yMiwiIUJyWs0lI40iMiwiIUJyWs0lI10iMiwiIUJyWs0lI20SMiwiIUJyWs0lI10SMiwiIUJyWs0lI00SMiwiIUJyWs0lIz0SMiwiIUJyWs0lIy0SMiwiIUJyWs0lIx0SMiwiIUJyWbpjIlJCLi4CbzOMcgATMgUmahR3cvpFIu0JgiXXajtZxqVmeyBHI3BigFHGdz5JgiDiO6NXdlRWYUJiOiQnI7xSfdJCbvJHd6UnIsISSiwiImJyW6ISbiwSXdJCOtkjIsISSisFLdJyNtkjIsISSisFLdJiNtkjIsISSisFLdJSNtkjIsISSisFLdJCNtkjIsISSisFLdJyMtkjIsISSisFLdJiMtkjIsISSisFLdJSMtkjIsISSisFLdJCOtgjIsISSisFLdJiNtgjIsISSisFLdJCNtgjIsISSisFLdJyMtgjIsISSisFLdJSMtgjIsISSisFLdJCOtcjIsISSisFLdJiNtcjIsISSisFLdJSNtcjIsISSisFLdJCNtcjIsISSisFLdJiNtYjIsISSisFLdJyMtYjIsISSisFLdJCOtQjIsISSisFLdJCNtQjIsISSisFLdJyMtQjIsISSisFLdJiMtQjIsISSisFLdJSMtQjIsISSisFLdJCOtMjIsISSisFLdJyNtMjIsISSisFLdJiNtMjIsISSisFLdJSNtMjIsISSisFLdJyMtMjIsISSisFLdJiMtMjIsISSisFLdJSMtMjIsISSisFLdJCOtIjIsISSisFLdJiNtIjIsISSisFLdJSNtIjIsISSisFLdJiMtIjIsISSisFLdJiNtEjIsISSisFLdJSNtEjIsISSisFLdJCNtEjIsISSisFLdJyMtEjIsISSisFLdJiMtEjIsISSisFLdJSMtEjIsISSis1W6ISZiwiIuEGbvBHIzAybrxWe0BShErWY0N3baBiLdCo41tmezO8dgkneyBHI8Wcd0BSYCWcei5JgiDiOh52b3lkI6ICdisHL9JCMtUjI6ICdhJCLiclI6ICciwSXdJCMtkjIsIiQisFLdJCMtgjIsIiQisFLdJCMtYjIsIiQisFLdJCOtUjIsIiQisFLdJCNtUjIsIiQisFLdJiMtUjIsIiQisFLdJSMtUjIsIiQisFLdJCMtUjIsIiQisFLdJCMtQjIsIiQisFLdJCMtMjIsIiQisFLdJCMtIjIsIiQisFLdJCMtEjIsIiQisFLdJCMtkjIsIyTisFLdJCMtgjIsIyTisFLdJCMtYjIsIyTisFLdJCOtUjIsIyTisFLdJCNtUjIsIyTisFLdJiMtUjIsIyTisFLdJSMtUjIsIyTisFLdJCMtUjIsIyTisFLdJCMtQjIsIyTisFLdJCMtMjIsIyTisFLdJCMtIjIsIyTisFLdJCMtEjIsIyTisFLdJCMtkjIsIiTisFLdJCMtgjIsIiTisFLdJCMtYjIsIiTisFLdJCOtUjIsIiTisFLdJCNtUjIsIiTisFLdJiMtUjIsIiTisFLdJSMtUjIsIiTisFLdJCMtUjIsIiTisFLdJCMtQjIsIiTisFLdJCMtMjIsIiTisFLdJCMtIjIsIiTisFLdJCMtEjIsIiTisFLdJCMtkjIsISSisFLdJCMtgjIsISSisFLdJCMtYjIsISSisFLdJCOtUjIsISSisFLdJCNtUjIsISSisFLdJiMtUjIsISSisFLdJSMtUjIsISSisFLdJCMtUjIsISSisFLdJCMtQjIsISSisFLdJCMtMjIsISSisFLdJCMtIjIsISSisFLdJCMtEjIsISSisFLdJCMtkjIsICTisFLdJCMtgjIsICTisFLdJCMtYjIsICTisFLdJCOtUjIsICTisFLdJCNtUjIsICTisFLdJiMtUjIsICTisFLdJSMtUjIsICTisFLdJCMtUjIsICTisFLdJCMtQjIsICTisFLdJCMtMjIsICTisFLdJCMtIjIsICTisFLdJCMtEjIsICTisFLdJCMtkjIsICVisFLdJCMtgjIsICVisFLdJCMtYjIsICVisFLdJCOtUjIsICVisFLdJCNtUjIsICVisFLdJiMtUjIsICVisFLdJSMtUjIsICVisFLdJCMtUjIsICVisFLdJCMtQjIsICVisFLdJCMtMjIsICVisFLdJCMtIjIsICVisFLdJCMtEjIsICVisFLdJCMtkjIsIyUisFLdJCMtgjIsIyUisFLdJCMtYjIsIyUisFLdJCOtUjIsIyUisFLdJCNtUjIsIyUisFLdJiMtUjIsIyUisFLdJSMtUjIsIyUisFLdJCMtUjIsIyUisFLdJCMtQjIsIyUisFLdJCMtMjIsIyUisFLdJCMtIjIsIyUisFLdJCMtEjIsIyUisFLdJCMtkjIsICUisFLdJCMtgjIsICUisFLdJCMtYjIsICUisFLdJCOtUjIsICUisFLdJCNtUjIsICUisFLdJiMtUjIsICUisFLdJSMtUjIsICUisFLdJCMtUjIsICUisFLdJCMtQjIsICUisFLdJCMtMjIsICUisFLdJCMtIjIsICUisFLdJCMtEjIsICUis1W6ISZiwiIuUWau1Wds92agoWZ0BydgkmbhBSZppHZZSseyBSb5RHI3ByhEHGdzBCvFXnagUGvF/WbgUWauBSeu5WagQ3ap5EIuEEIllmbtVHbvtGI3BCL1ASZppHZZSseyBydgQ3clpGIshWYEJiOiQnI7tlOiMjIs0VfiQTL3IiOiQXYiwiICJiOiAnIs01W6ISZiwiIuUWau1Wds92agoWZ0BydgkmbhBSZppHZZSseyBSb5RHI3ByhEHGdzBCvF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UWa6RWmErncg0We0BydgcIxhR3cgwbx1pGIlxbxv1GIllmbgknbulGI0tWaOBiLEBSYu1Wds92agwCOgQWhErncgoTZs9Gcg8mbkVmag82aslHdg8mgFHGdz9megknblxEIhxGRiojI0Jyes0XXikjUiwiIQJCLiwmIbpjItJCLd1lI20SOiwiICJyWs0lI10SOiwiICJyWs0lI00SOiwiICJyWs0lIz0SOiwiICJyWs0lIw0SOiwiICJyWs0lIw0SOiwiIMJyWs0lI20SOiwiIXJyWs0lI10SOiwiIXJyWs0lI00SOiwiIXJyWs0lIz0SOiwiIXJyWs0lIw0SOiwiIXJyWbpjIlJCLi4yhEHGdzByYZSca3BSbhRHIlxbxv1GIllmbgknbulGI0tWaOBiL5ASZppHZZSseyBydgUIx8WcZsBSYrlnc0FGUgEGbvBHIldXasxbxv1GIll2a0NXe6N3ViojI0Jyes0XXiUke6UnIsIyTiwiImJyW6ISbiwSXdJiNtkjIsIyTisFLdJSNtkjIsIyTisFLdJCNtkjIsIyTisFLdJyMtkjIsIyTisFLdJCMtkjIsIyTisFLdJiNtUjIsIyTisFLdJCNtUjIsIyTisFLdJCMtUjIsIyTis1W6ISZiwiIuw2sDDHI5ASZqFGdz9mWg4SnAKual5mejlWbv52brVGIll2chx2agcHICWcei5JgiDiOyF2az9kI6ICdisHL91lI0l2a6UnIsICUiwiImJyW6ISbiwSXdJiNtgjIsICUisFLdJCNtgjIsICUisFLdJyMtgjIsICUisFLdJiNtcjIsICUisFLdJSNtcjIsICUisFLdJCNtcjIsICUisFLdJiNtYjIsICUisFLdJyMtYjIsICUisFLdJCMtYjIsICUisFLdJiNtUjIsICUisFLdJCNtUjIsICUisFLdJCMtUjIsICUis1W6ISZiwiIuw2sDDHI1ASZqFGdz9mWg4SnAKeauh2Y1tGI6BymFrWZyN7w0tGI3BigFnnYeCo4goza5JHdhBlI6ICdisHL9JiMtMjI6ICdhJCLi4kI6ICciwSXdJiMtkjIsICUisFLdJiMtYjIsICUisFLdJiMtUjIsICUisFLdJiNtMjIsICUisFLdJSNtMjIsICUisFLdJyMtMjIsICUisFLdJiMtMjIsICUisFLdJCMtMjIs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wiITJyWs0lIx0yMiwiITJyWs0lIw0yMiwiITJyWs0lI10iMiwiITJyWs0lIy0iMiwiITJyWs0lIw0iMiwiITJyWs0lI00SMiwiITJyWs0lIy0SMiwiITJyWs0lIx0SMiwiITJyWs0lIw0SMiwiITJyWbpjIlJCLi4SYs9GcgIDIFSsahR3cvpHI55WaiF2UgEGbEBiLhp3c1VGZhRFIr9mYvBCvFXHdgUWaz92azBybwBSYCWceiBSYulmYhNFI6k2dzOcbgE2ahxmez9GcgEGIsEGbvBHIyAybrxWe0BCvFXnagEWbgo3c1VGZhRlI6ICdisHL91lIFpnO1JCLiwkIsIiZislOi0mIs0VXiQTL1ICLiwkIbxSXiITL1ICLiwkIbxSXiETL1ICLiwkIbxSXiATL1ICLiwkIbxSXiQTL0ICLiwkIbxSXiMTL0ICLiwkIbxSXiITL0ICLiwkIbxSXiETL0ICLiwkIbxSXiATL0ICLiwkIbxSXiUTLzICLiwkIbxSXiMTLzICLiwkIbxSXiITLzICLiwkIbxSXiETLzICLiwkIbxSXiATLzICLiwkIbxSXiUTLyICLiwkIbxSXiITLyICLiwkIbxSXiATLyICLiwkIbxSXiQTLxICLiwkIbxSXiITLxICLiwkIbxSXiETLxICLiwkIbxSXiATLxICLiwkIbtlOiUmIsIiLhx2bwByMg82aslHdgUIxqFGdz9mWg4SnAKual5mejlWbv52brVGIll2chx2agcHIhJYx5JmnAKOI6EmblxkI6ICdisHL91lI39GZul2d6UnIsICViwiImJyW6ISbiwSXdJyMtYjIsICVisFLdJiMtYjIsICVisFLdJCNtUjIsICVisFLdJiMtUjIsICVisFLdJSMtUjIsICVisFLdJCMtUjIsICVisFLdJCNtQjIsICVisFLdJyMtQjIsICVisFLdJiMtQjIsICVisFLdJSMtQjIsICVisFLdJCMtQjIsICVisFLdJSNtMjIsICVisFLdJyMtMjIsICVisFLdJiMtMjIsICVisFLdJSMtMjIsICVisFLdJSNtIjIsICVisFLdJiMtIjIsICVisFLdJCMtIjIsICVisFLdJCNtEjIsICVisFLdJiMtEjIsICVisFLdJSMtEjIsICVisFLdJCMtEjIsICVis1W6ISZiwiIuEGbvBHIyAybrxWe0BShErWY0N3baBiLdCo4llmbr9GI5pncwBigFHWa6RWZpNnnAKOI6o3c1VGZhRlI6ICdisHL91lILpnO1JCLiAlIsIiZislOi0mIs0VXiMTL2ICLiAlIbxSXiITL2ICLiAlIbxSXiATL2ICLiAlIbxSXiQTL1ICLiAlIbxSXiITL1ICLiAlIbxSXiETL1ICLiAlIbxSXiATL1ICLiAlIbxSXiQTL0ICLiAlIbxSXiMTL0ICLiAlIbxSXiITL0ICLiAlIbxSXiETL0ICLiAlIbxSXiATL0ICLiAlIbxSXiUTLzICLiAlIbxSXiMTLzICLiAlIbxSXiITLzICLiAlIbxSXiETLzICLiAlIbxSXiATLzICLiAlIbxSXiUTLyICLiAlIbxSXiITLyICLiAlIbxSXiATLyICLiAlIbxSXiETLxICLiAlIbxSXiATLxICLiAlIbtlOiUmIsIiLhx2bwBiMg82aslHdgUIxqFGdz9mWg4SnAKuallmbkVmeyBHIp5GajV3agcHICWcei5JgiDiOrlnc0FGUiojI0JyebpjIxIye"
 }};
